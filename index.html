@@ -1,0 +1,1766 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ORCL Q2 FY27 財報、電話會議與 Form 10-Q 鑑識級研究報告</title>
+  <meta name="description" content="甲骨文公司（NYSE: ORCL）Q2 FY27 財報、電話會議管理層審計與 Form 10-Q 鑑識級互動研究報告（2026 年 12 月 16 日基準）" />
+    <meta name="theme-color" content="#f8f9fb" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0b111a" media="(prefers-color-scheme: dark)" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="ORCL Q2 FY27 報告" />
+  <script>
+    (function() {
+      try {
+        var saved = localStorage.getItem('orcl-report-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (saved === 'dark' || (!saved && prefersDark)) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --background: #f8f9fb;
+      --content: #f1f4f8;
+      --card: #ffffff;
+      --sidebar: #f1f4f8;
+      --border: #d5dde8;
+      --card-border: #e5eaf1;
+      --foreground: #0f172a;
+      --muted-foreground: #475569;
+      --placeholder: #94a3b8;
+      --code-foreground: #1e293b;
+      --primary: #1d4ed8;
+      --primary-foreground: #ffffff;
+      --secondary: #e2e8f0;
+      --secondary-foreground: #0f172a;
+      --accent: #e2e8f0;
+      --link: #1d4ed8;
+      --success: #0f766e;
+      --warning: #b45309;
+      --error: #be123c;
+      --chart-1: #1d4ed8;
+      --chart-2: #0284c7;
+      --chart-3: #64748b;
+      --chart-4: #0f766e;
+      --chart-5: #b45309;
+      --chart-6: #be123c;
+    }
+    html.dark {
+      --background: #0b111a;
+      --content: #111927;
+      --card: #151f2e;
+      --sidebar: #111927;
+      --border: #273549;
+      --card-border: #1e293b;
+      --foreground: #f1f5f9;
+      --muted-foreground: #94a3b8;
+      --placeholder: #64748b;
+      --code-foreground: #e2e8f0;
+      --primary: #3b82f6;
+      --primary-foreground: #ffffff;
+      --secondary: #1e293b;
+      --secondary-foreground: #f1f5f9;
+      --accent: #1e293b;
+      --link: #60a5fa;
+      --success: #10b981;
+      --warning: #f59e0b;
+      --error: #f43f5e;
+      --chart-1: #3b82f6;
+      --chart-2: #38bdf8;
+      --chart-3: #94a3b8;
+      --chart-4: #10b981;
+      --chart-5: #f59e0b;
+      --chart-6: #f43f5e;
+    }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", "PingFang TC", "Hiragino Sans CNS", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+      background-color: var(--background);
+      color: var(--foreground);
+      line-height: 1.68;
+    }
+    .overflow-x-auto { -webkit-overflow-scrolling: touch; }
+    .sticky-header { background-color: color-mix(in srgb, var(--background) 92%, transparent); }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    .tint-success { background-color: color-mix(in srgb, var(--success) 12%, transparent); border-color: color-mix(in srgb, var(--success) 32%, transparent); }
+    .tint-warning { background-color: color-mix(in srgb, var(--warning) 13%, transparent); border-color: color-mix(in srgb, var(--warning) 35%, transparent); }
+    .tint-error   { background-color: color-mix(in srgb, var(--error) 12%, transparent); border-color: color-mix(in srgb, var(--error) 32%, transparent); }
+    .tint-primary { background-color: color-mix(in srgb, var(--primary) 11%, transparent); border-color: color-mix(in srgb, var(--primary) 30%, transparent); }
+    .tint-muted   { background-color: color-mix(in srgb, var(--muted-foreground) 8%, transparent); }
+    .nav-pill.active {
+      background-color: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .seg-btn.active {
+      background-color: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .svg-node {
+      cursor: pointer;
+      transition: opacity 0.16s ease, transform 0.16s ease;
+    }
+    .svg-node:hover { opacity: 0.9; }
+    .svg-node.selected rect {
+      stroke-width: 2.5;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .report-table th {
+      font-weight: 600;
+      white-space: nowrap;
+      border-bottom: 1.5px solid var(--border);
+      padding: 0.65rem 0.75rem;
+      font-size: 0.75rem;
+      color: var(--muted-foreground);
+      text-align: left;
+    }
+    .report-table td {
+      border-bottom: 1px solid var(--card-border);
+      padding: 0.65rem 0.75rem;
+      font-size: 0.8125rem;
+      vertical-align: top;
+    }
+    .report-table tbody tr:hover {
+      background-color: color-mix(in srgb, var(--accent) 45%, transparent);
+    }
+    .chart-tooltip {
+      pointer-events: none;
+      position: absolute;
+      z-index: 30;
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      color: var(--foreground);
+      border-radius: 0.5rem;
+      padding: 0.55rem 0.75rem;
+      font-size: 0.75rem;
+      box-shadow: 0 8px 24px color-mix(in srgb, var(--foreground) 12%, transparent);
+      opacity: 0;
+      transition: opacity 0.12s ease;
+      min-width: 175px;
+    }
+    .section-anchor { scroll-margin-top: 4.5rem; }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+
+  <!-- Top Reading Progress Bar -->
+  <div class="fixed top-0 left-0 right-0 h-0.5 z-50 bg-transparent">
+    <div id="read-progress" class="h-full bg-[var(--primary)] transition-[width] duration-75" style="width: 0%"></div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 sticky-header backdrop-blur border-b border-[var(--border)]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 min-w-0 shrink-0">
+        <span class="font-mono text-xs font-bold tracking-wider px-2 py-0.5 rounded bg-[var(--primary)] text-[var(--primary-foreground)]">ORCL</span>
+        <span class="text-xs sm:text-sm font-semibold truncate">Q2 FY27 深度研究報告</span>
+      </div>
+      <nav aria-label="章節導覽" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-1 min-w-0">
+        <a href="#sec-summary" class="nav-pill active whitespace-nowrap text-xs px-2.5 py-1 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">執行摘要</a>
+        <a href="#sec-financials" class="nav-pill whitespace-nowrap text-xs px-2.5 py-1 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">財報與利潤率</a>
+        <a href="#sec-forensic" class="nav-pill whitespace-nowrap text-xs px-2.5 py-1 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">10-Q 與融資</a>
+        <a href="#sec-call" class="nav-pill whitespace-nowrap text-xs px-2.5 py-1 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">電話會審計</a>
+        <a href="#sec-market" class="nav-pill whitespace-nowrap text-xs px-2.5 py-1 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">股債與估值</a>
+        <a href="#sec-scenarios" class="nav-pill whitespace-nowrap text-xs px-2.5 py-1 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">情境與紅線</a>
+        <a href="#sec-sources" class="nav-pill whitespace-nowrap text-xs px-2.5 py-1 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">資料來源</a>
+      </nav>
+      <button id="theme-toggle" type="button" aria-label="切換深淺色模式" title="切換深淺色模式" class="shrink-0 text-xs px-2.5 py-1.5 rounded-md border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:bg-[var(--content)] cursor-pointer transition-colors">
+        <span id="theme-label">深色</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-10">
+
+    <!-- ==================== HERO / MASTHEAD ==================== -->
+    <section id="sec-summary" class="section-anchor space-y-6">
+      <div class="border-b border-[var(--border)] pb-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--muted-foreground)]">
+          <div class="flex flex-wrap items-center gap-2 font-mono">
+            <span>INSTITUTIONAL EQUITY RESEARCH</span>
+            <span>·</span>
+            <span>NYSE: ORCL</span>
+            <span>·</span>
+            <span>基準日：2026 年 12 月 16 日（開盤前）</span>
+          </div>
+          <span class="font-mono">涵蓋 Q2 FY27 財報 / 12/14 法說會 / 12/15 Form 10-Q</span>
+        </div>
+
+        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight leading-snug text-[var(--foreground)]">
+          甲骨文（Oracle）Q2 FY27 財報、電話會議與 Form 10-Q 鑑識級研究報告
+        </h1>
+        <p class="text-sm sm:text-base text-[var(--muted-foreground)] max-w-4xl">
+          工程交付滿分，財務揭露失分：當 12 倍預估本益比的 AI 成長敘事，正面撞擊 374 bps 垃圾級信用定價與 133 億美元預付款退款風暴。
+        </p>
+
+        <!-- Rating & Core Market Strip -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 pt-2">
+          <div class="p-3 rounded-lg border tint-warning">
+            <div class="text-xs text-[var(--muted-foreground)]">投資評等</div>
+            <div class="text-base font-bold text-[var(--warning)] mt-0.5">中性審慎</div>
+            <div class="text-xs text-[var(--muted-foreground)] mt-0.5">高波動事件驅動</div>
+          </div>
+          <div class="p-3 rounded-lg bg-[var(--card)] border border-[var(--border)]">
+            <div class="text-xs text-[var(--muted-foreground)]">參考股價（12/15）</div>
+            <div class="text-base font-bold tabular-nums mt-0.5">108.32 美元</div>
+            <div class="text-xs text-[var(--success)] tabular-nums mt-0.5">正規 +9.86%｜盤後 -1.2%</div>
+          </div>
+          <div class="p-3 rounded-lg bg-[var(--card)] border border-[var(--border)]">
+            <div class="text-xs text-[var(--muted-foreground)]">基準目標／機率加權</div>
+            <div class="text-base font-bold tabular-nums mt-0.5">105–145 美元</div>
+            <div class="text-xs text-[var(--muted-foreground)] tabular-nums mt-0.5">加權公允價約 131 美元</div>
+          </div>
+          <div class="p-3 rounded-lg bg-[var(--card)] border border-[var(--border)]">
+            <div class="text-xs text-[var(--muted-foreground)]">OCI 雲端基建（Q2）</div>
+            <div class="text-base font-bold text-[var(--success)] tabular-nums mt-0.5">100.37 億美元</div>
+            <div class="text-xs text-[var(--muted-foreground)] tabular-nums mt-0.5">年增 +146.1%｜季增 +35.9%</div>
+          </div>
+          <div class="p-3 rounded-lg border tint-error">
+            <div class="text-xs text-[var(--muted-foreground)]">10-Q 雙重炸彈</div>
+            <div class="text-base font-bold text-[var(--error)] tabular-nums mt-0.5">133 億／157 億</div>
+            <div class="text-xs text-[var(--muted-foreground)] mt-0.5">預付款退款／Nvidia 貸款</div>
+          </div>
+          <div class="p-3 rounded-lg border tint-error">
+            <div class="text-xs text-[var(--muted-foreground)]">5Y CDS／信用評等</div>
+            <div class="text-base font-bold text-[var(--error)] tabular-nums mt-0.5">373.9 bps</div>
+            <div class="text-xs text-[var(--muted-foreground)] mt-0.5">S&amp;P BBB-｜Moody's 負面</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Core Thesis Verdict Box -->
+      <div class="p-5 rounded-xl bg-[var(--card)] border border-[var(--border)] space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--card-border)] pb-3">
+          <h2 class="text-base sm:text-lg font-bold">一、執行摘要與核心投資結論（Investment Verdict）</h2>
+          <span class="text-xs font-mono px-2.5 py-0.5 rounded border tint-warning text-[var(--warning)] font-semibold">切勿在 12/15 軋空大漲後追價</span>
+        </div>
+        <p class="text-sm leading-relaxed">
+          甲骨文於 12 月 14 日公布的 <strong>Q2 FY27</strong> 業績與隔日（12 月 15 日）申報的 <strong>Form 10-Q</strong>，呈現科技巨頭罕見的「<strong>營運執行奇蹟 vs. 財務揭露失分</strong>」雙重人格。Oracle 絕非瀕臨違約的純槓桿 GPU 租賃商（與 CDS 逾 1,400 bps 的 CoreWeave 不同），其近四季剔除預付款後核心營業現金流達 <strong>348.2 億美元</strong>（含預付款 GAAP OCF 為 512.8 億美元），搭配 <strong>12.02 倍預估本益比（PEG 0.42）</strong>具長線賠率；但我們明確反對盲目採信華爾街多數撰於 12/15 晚間 FT 退款報導前的 <strong>208–226 美元</strong>翻倍目標價。
+        </p>
+
+        <!-- Two-Column Clash -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="p-4 rounded-lg border tint-success space-y-2">
+            <div class="text-xs font-bold uppercase tracking-wide text-[var(--success)]">多頭硬核實證｜營運執行近乎滿分</div>
+            <ul class="text-xs sm:text-sm space-y-1.5 list-disc pl-4 text-[var(--foreground)]">
+              <li><strong>總營收 220.89 億美元（+37.6% YoY）</strong>，勝財測中位數近 9 億美元；<strong>OCI / IaaS 首度破百億至 100.37 億美元（+146.1% YoY）</strong>，勝共識 ~11%。</li>
+              <li>德州 Abilene 吉瓦園區（45.5 萬顆 GB200、832 MW）提前竣工；單季跨 7 國交付 77 專案，供電至創收 &lt;35 天，70% 產能來自非超大園區。</li>
+              <li>GPU 稼動率 <strong>98%</strong>，微軟 Bing 棄租舊叢集於歸還前以 <strong>+12% 溢價</strong>轉售並於 <strong>6.5 小時</strong>完成重新配置；Google 大規模導入 TPU 至 OCI、Meta 交付逾 10 萬顆 GPU。</li>
+              <li><strong>NTM（未來 12 個月）RPO 逆勢季增 +10.9%（年增 +82.9%）至 957 億美元</strong>，直接覆蓋 FY27 全年 900 億+ 營收指引；Ellison 終止 5,000 萬股減持計畫且 0 股賣出。</li>
+            </ul>
+          </div>
+
+          <div class="p-4 rounded-lg border tint-error space-y-2">
+            <div class="text-xs font-bold uppercase tracking-wide text-[var(--error)]">空頭鑑識警報｜10-Q 雙重炸彈與誠信裂痕</div>
+            <ul class="text-xs sm:text-sm space-y-1.5 list-disc pl-4 text-[var(--foreground)]">
+              <li><strong>133 億美元預付款退款負債（Note 1/6）</strong>：受 BIS 11/19 新規衝擊，65 億流動＋68 億非流動退款佔累計融資型預付款 <strong>80.8%</strong>，遞延收入單季雪崩 -164.7 億，<strong>淨營運資金轉負（-20.5 億美元）</strong>。CFO 前一日在法說會竟稱隔日 10-Q「<em>nothing else there</em>」。</li>
+              <li><strong>157 億美元 Nvidia 5.50% 擔保貸款（Note 4）</strong>：非循環 DDTL 採<strong>融資設備第一順位留置權</strong>，次順位化逾 1,250 億無擔保債；且 10-Q Note 2 顯示全體債券公允價值已跌至 <strong>78.2 美分／美元</strong>（總折價擴大至 294 億）。</li>
+              <li><strong>毛利率重挫 -782 bps（66.5%→58.7%）</strong>，折舊暴增 +144.7% 至 41.69 億（6 年寬鬆年限），全場法說會隻字未提毛利率，42.3% Non-GAAP 營益率全靠壓縮費用與 28 億裁員支撐。</li>
+              <li><strong>表內外廣義承諾 5,130.5 億美元</strong>（表內債+租賃 1,878.5 億＋表外未啟用租約 2,630 億＋採購義務 622 億），半數租約資本化後 EV/EBITDA 由 12.1x 躍升至 ~15.5x–15.9x。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="text-xs sm:text-sm p-3.5 rounded-lg tint-muted border border-[var(--card-border)]">
+          <strong>右側重估前提（何時轉多）：</strong>唯有當 <strong>(1) 2H FY27 FCF 確實自 1H 的 -298 億美元收斂至 -50 億美元指引附近</strong>、<strong>(2) 5 年期 CDS 回落至 250 bps 以下且守住 BBB-／Baa2 投資級評等</strong>、<strong>(3) 2027/2/17 BIS 死線過關且 OpenAI（佔 RPO ~47%）化解成長停滯與資金憂慮</strong> 時，方具向 175–220 美元系統性估值修復條件。
+        </div>
+      </div>
+
+      <!-- KPI Snapshot Table -->
+      <div class="rounded-xl bg-[var(--card)] border border-[var(--border)] overflow-hidden">
+        <div class="px-5 py-3.5 border-b border-[var(--card-border)] flex flex-wrap items-center justify-between gap-2">
+          <h3 class="text-sm font-bold">執行摘要關鍵指標快照（Executive KPI Snapshot）</h3>
+          <span class="text-xs text-[var(--muted-foreground)]">基準：Q2 FY27（截至 2026/11/30）與 12/15–16 最新市場數據</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="report-table w-full">
+            <thead>
+              <tr>
+                <th>核心維度</th>
+                <th>Q2 FY27 實際／最新讀數</th>
+                <th>年增／季變動</th>
+                <th>對照官方財測／共識</th>
+                <th>關鍵訊號判讀</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="font-semibold">股價與跨日表現</td>
+                <td class="tabular-nums"><strong>108.32 美元</strong>（12/15 收）<br/><span class="text-xs text-[var(--muted-foreground)]">盤後 107.00 美元（-1.2%）</span></td>
+                <td class="tabular-nums"><span class="text-[var(--success)] font-semibold">+9.86%</span>（量能 2.56x）<br/><span class="text-xs text-[var(--muted-foreground)]">距 ATH 345.72 美元 -68.7%</span></td>
+                <td>仍低於 11/2 增發價 116 美元；同日道指 -1.62%、NVDA -3.56%</td>
+                <td>軋空助推漲勢，尚未完全定價晚間 FT 133 億退款報導</td>
+              </tr>
+              <tr>
+                <td class="font-semibold">總營收 / OCI</td>
+                <td class="tabular-nums">總營收 <strong>220.89 億</strong><br/>OCI <strong>100.37 億</strong>（年化 &gt;400 億）</td>
+                <td class="tabular-nums text-[var(--success)] font-semibold">總 +37.6% YoY｜+14.2% QoQ<br/>OCI +146.1% YoY｜+35.9% QoQ</td>
+                <td>總營收勝 LSEG +3.6%（+7.69 億）<br/>OCI 勝共識 ~+11%</td>
+                <td>提前 ≥6 週交付產能驅動大勝；總雲端佔比達 64.9%</td>
+              </tr>
+              <tr>
+                <td class="font-semibold">Non-GAAP EPS</td>
+                <td class="tabular-nums"><strong>2.04 美元</strong><br/><span class="text-xs text-[var(--muted-foreground)]">GAAP 1.58 美元（-24.8%）</span></td>
+                <td class="tabular-nums">表面 -9.7%（去年含 Ampere 27 億）<br/><strong class="text-[var(--success)]">剔除後年增 +33%</strong></td>
+                <td>勝財測中位數與 LSEG（1.89 美元）<strong>+0.15 美元（+7.9%）</strong></td>
+                <td>靠極限砍費用守住 42.27% 營益率，抵銷毛利重挫</td>
+              </tr>
+              <tr>
+                <td class="font-semibold">RPO vs. NTM RPO</td>
+                <td class="tabular-nums">總 RPO <strong>6,380 億</strong><br/><strong>NTM RPO 957 億（15%）</strong></td>
+                <td class="tabular-nums"><span class="text-[var(--error)]">總 RPO -260 億（-3.9% QoQ）</span><br/><span class="text-[var(--success)] font-semibold">NTM +10.9% QoQ／+82.9% YoY</span></td>
+                <td>總 RPO 遜共識（6,918.3 億）-7.8%</td>
+                <td>新簽 420 億仍季減，隱含 ~460 億+ 法規移除；但短期能見度創高</td>
+              </tr>
+              <tr>
+                <td class="font-semibold">CapEx 與 FCF</td>
+                <td class="tabular-nums">Q2 CapEx <strong>308.25 億</strong><br/><span class="text-[var(--error)] font-semibold">Q2 FCF -244.18 億</span></td>
+                <td class="tabular-nums">CapEx +156.2% YoY<br/>1H CapEx 593.24 億超 FY26 全年</td>
+                <td>CapEx 高共識 ~52%<br/>FCF 遜共識（-144 億）約 100 億</td>
+                <td>連 7 季負 FCF；單季燒錢已超越單季總營收</td>
+              </tr>
+              <tr>
+                <td class="font-semibold">真實槓桿與信用</td>
+                <td class="tabular-nums">表內債+租賃 <strong>1,878.5 億</strong><br/>債價 <strong>78.2 美分</strong>｜CDS <strong>373.9 bps</strong></td>
+                <td class="tabular-nums">表外未啟用租賃 <strong>2,630 億</strong><br/>採購義務 <strong>622 億</strong>（半年增 5x）</td>
+                <td>S&amp;P BBB-（距垃圾僅 1 檔）<br/>Moody's Baa2 負面</td>
+                <td>股債嚴重割裂；約 1,200 億債券面臨投資級指數移出懸崖</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 2: FINANCIALS, CHARTS, MARGIN, RPO ==================== -->
+    <section id="sec-financials" class="section-anchor space-y-6">
+      <div class="flex flex-wrap items-end justify-between gap-2 border-b border-[var(--border)] pb-3">
+        <div>
+          <span class="text-xs font-mono text-[var(--muted-foreground)]">SECTION 02 · EARNINGS &amp; MARGIN ANATOMY</span>
+          <h2 class="text-xl font-bold mt-0.5">二、Q2 FY27 財報拆解、六季趨勢與利潤率解剖</h2>
+        </div>
+        <span class="text-xs text-[var(--muted-foreground)]">美洲區貢獻固定匯率營收增量 96%（163.72 億，+56% YoY）</span>
+      </div>
+
+      <!-- Interactive Chart 1: 6-Quarter Financial Trajectory -->
+      <div class="p-5 rounded-xl bg-[var(--card)] border border-[var(--border)] space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h3 class="text-sm sm:text-base font-bold">六季雙軌剪刀差互動圖表（Q1 FY26 – Q2 FY27）</h3>
+            <p id="chart1-subtitle" class="text-xs text-[var(--muted-foreground)] mt-0.5">營收與 OCI 指數級加速，對比自由現金流連續 7 季深度失血（單位：十億美元）</p>
+          </div>
+          <div class="flex flex-wrap gap-1.5" role="tablist" aria-label="六季圖表模式切換">
+            <button type="button" data-chart1-mode="growth" class="seg-btn active text-xs px-3 py-1.5 rounded-md border border-[var(--border)] cursor-pointer transition-colors">營收／OCI vs. FCF</button>
+            <button type="button" data-chart1-mode="cashflow" class="seg-btn text-xs px-3 py-1.5 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer transition-colors">OCF 結構 vs. CapEx</button>
+            <button type="button" data-chart1-mode="ebitda" class="seg-btn text-xs px-3 py-1.5 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer transition-colors">折舊爬坡 vs. Adj. EBITDA</button>
+          </div>
+        </div>
+
+        <div class="sm:hidden text-xs text-[var(--muted-foreground)]">← 左右滑動查看完整圖表，點擊柱體顯示數值 →</div>
+        <div class="relative w-full overflow-x-auto">
+          <div id="chart1-container" class="min-w-[540px] w-full"></div>
+          <div id="chart1-tooltip" class="chart-tooltip"></div>
+        </div>
+        <div id="chart1-legend" class="flex flex-wrap items-center gap-4 text-xs text-[var(--muted-foreground)] pt-1 border-t border-[var(--card-border)]"></div>
+      </div>
+
+      <!-- Segment P&L Table -->
+      <div class="rounded-xl bg-[var(--card)] border border-[var(--border)] overflow-hidden">
+        <div class="px-5 py-3.5 border-b border-[var(--card-border)] flex flex-wrap items-center justify-between gap-2">
+          <h3 class="text-sm font-bold">Q2 FY27 損益與分部營收全面對照（百萬美元，除 EPS 外）</h3>
+          <span class="text-xs text-[var(--muted-foreground)]">來源：Q2 FY27 Form 8-K EX-99.1、10-Q 與 LSEG 共識</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="report-table w-full tabular-nums">
+            <thead>
+              <tr>
+                <th>項目（百萬美元）</th>
+                <th class="text-right">Q2 FY27</th>
+                <th class="text-right">Q1 FY27</th>
+                <th class="text-right">Q2 FY26</th>
+                <th class="text-right">YoY (USD)</th>
+                <th class="text-right">QoQ</th>
+                <th>官方財測／共識與重點備註</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="font-semibold">
+                <td>總營收（Total Revenues）</td>
+                <td class="text-right">22,089</td>
+                <td class="text-right">19,345</td>
+                <td class="text-right">16,058</td>
+                <td class="text-right text-[var(--success)]">+37.6%</td>
+                <td class="text-right">+14.2%</td>
+                <td class="font-normal">勝財測中位數 +892；勝 LSEG（21,320）+3.6%</td>
+              </tr>
+              <tr class="font-semibold">
+                <td>總雲端營收（IaaS + SaaS）</td>
+                <td class="text-right">14,328</td>
+                <td class="text-right">11,607</td>
+                <td class="text-right">7,977</td>
+                <td class="text-right text-[var(--success)]">+79.6%</td>
+                <td class="text-right">+23.4%</td>
+                <td class="font-normal">勝 StreetAccount（13,390）+7.0%；佔總營收 <strong>64.9%</strong></td>
+              </tr>
+              <tr>
+                <td class="pl-5">• 雲端基礎設施（IaaS / OCI）</td>
+                <td class="text-right font-semibold">10,037</td>
+                <td class="text-right">7,388</td>
+                <td class="text-right">4,079</td>
+                <td class="text-right text-[var(--success)] font-semibold">+146.1%</td>
+                <td class="text-right font-semibold">+35.9%</td>
+                <td>運算/儲存 ~9,000（+179%，非 GPU +63%）；雲端 DB ~900（+24%，多雲 DB <strong>+208%</strong>）</td>
+              </tr>
+              <tr>
+                <td class="pl-5">• 雲端應用（SaaS）</td>
+                <td class="text-right">4,291</td>
+                <td class="text-right">4,219</td>
+                <td class="text-right">3,898</td>
+                <td class="text-right">+10.1%</td>
+                <td class="text-right">+1.7%</td>
+                <td>符合預期（Fusion +14%、產業 SaaS +12%、NetSuite +5%）</td>
+              </tr>
+              <tr>
+                <td>傳統軟體（授權＋支援）</td>
+                <td class="text-right">5,637</td>
+                <td class="text-right">5,550</td>
+                <td class="text-right">5,877</td>
+                <td class="text-right text-[var(--error)]">-4.1%</td>
+                <td class="text-right">+1.6%</td>
+                <td>授權 793（-15.5%）、支援 4,844（-1.9%）</td>
+              </tr>
+              <tr>
+                <td>硬體（Hardware） / 服務（Services）</td>
+                <td class="text-right">723 / 1,401</td>
+                <td class="text-right">774 / 1,414</td>
+                <td class="text-right">776 / 1,428</td>
+                <td class="text-right text-[var(--error)]">-6.8% / -1.9%</td>
+                <td class="text-right">-6.6% / -0.9%</td>
+                <td>硬體利潤率降至 60%；服務裁員使利潤率擴至 28%（+400 bps）</td>
+              </tr>
+              <tr>
+                <td class="font-semibold">GAAP 毛利（不含攤銷）</td>
+                <td class="text-right font-semibold">12,969</td>
+                <td class="text-right">11,612</td>
+                <td class="text-right">10,684</td>
+                <td class="text-right">+21.4%</td>
+                <td class="text-right">+11.7%</td>
+                <td><strong class="text-[var(--error)]">毛利率 58.71%（-782 bps YoY）</strong>；Non-GAAP 59.59%（-825 bps）</td>
+              </tr>
+              <tr>
+                <td class="font-semibold">GAAP / Non-GAAP 營業利益</td>
+                <td class="text-right font-semibold">7,430 / 9,337</td>
+                <td class="text-right">6,728 / 8,151</td>
+                <td class="text-right">4,731 / 6,721</td>
+                <td class="text-right text-[var(--success)]">+57.0% / +38.9%</td>
+                <td class="text-right">+10.4% / +14.6%</td>
+                <td>GAAP 營益率 33.64%（+417 bps）；Non-GAAP <strong>42.27%</strong>（+41 bps）</td>
+              </tr>
+              <tr>
+                <td>利息費用（Interest Expense）</td>
+                <td class="text-right text-[var(--error)]">(1,531)</td>
+                <td class="text-right">(1,428)</td>
+                <td class="text-right">(1,057)</td>
+                <td class="text-right text-[var(--error)]">+44.8%</td>
+                <td class="text-right">+7.2%</td>
+                <td>Q3 指引跳升至 <strong>18–20 億</strong>；FY27 全年 69–71 億（Q4 年化破 80 億）</td>
+              </tr>
+              <tr>
+                <td class="font-semibold">Non-GAAP 稀釋 EPS（美元）</td>
+                <td class="text-right font-bold">2.04</td>
+                <td class="text-right">1.92</td>
+                <td class="text-right">2.26*</td>
+                <td class="text-right text-[var(--success)] font-semibold">+33%*</td>
+                <td class="text-right">+6.3%</td>
+                <td>勝共識 1.89 美元 +7.9%（*去年含 Ampere 27 億稅前收益／0.73 美元）</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Margin Anatomy + Burry Depreciation Warning -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div class="p-5 rounded-xl bg-[var(--card)] border border-[var(--border)] space-y-3">
+          <h3 class="text-sm sm:text-base font-bold">利潤率結構解剖：毛利雪崩 vs. 費用端極限護盤</h3>
+          <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">
+            42.27% 的 Non-GAAP 營益率背後是一場劇烈置換：雲端與軟體直接成本年增 <strong>+100%</strong>（部門直接利潤率 59% → 54%）、折舊暴增 <strong>+144.7% 至 41.69 億美元</strong>、營業租賃費用翻倍至 13.18 億；管理層靠約 <strong>1,100 bps</strong> 的極限費用壓縮勉強守住營益率。
+          </p>
+          <div class="space-y-2.5 pt-1 text-xs">
+            <div>
+              <div class="flex justify-between mb-1"><span>GAAP 毛利率（不含攤銷）</span><span class="font-mono font-semibold text-[var(--error)]">66.53% → 58.71%（-782 bps）</span></div>
+              <div class="w-full h-2 rounded-full bg-[var(--border)] overflow-hidden"><div class="h-full bg-[var(--error)]" style="width: 58.7%"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-1"><span>三項核心 OpEx 佔營收比（S&amp;M 8% + R&amp;D 11% + G&amp;A 2%）</span><span class="font-mono font-semibold text-[var(--success)]">32% → 21%（大壓 1,100 bps）</span></div>
+              <div class="w-full h-2 rounded-full bg-[var(--border)] overflow-hidden"><div class="h-full bg-[var(--success)]" style="width: 21%"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-1"><span>2026 重組裁員總預算（Note 5，較 5 月 21 億上調）</span><span class="font-mono font-semibold text-[var(--warning)]">28.03 億美元（已提列 25.26 億）</span></div>
+              <div class="w-full h-2 rounded-full bg-[var(--border)] overflow-hidden"><div class="h-full bg-[var(--warning)]" style="width: 90%"></div></div>
+            </div>
+          </div>
+          <p class="text-xs text-[var(--muted-foreground)] pt-1">
+            <strong>邊際警示：</strong>當 S&amp;M 已壓至 8%、R&amp;D 降至 11%，費用減壓已近極限；CFO 已預警 Q3／Q4 受 Shackelford（Vera Rubin 1 月啟動）爬坡影響，營益率將「略微下滑」。
+          </p>
+        </div>
+
+        <div class="p-5 rounded-xl bg-[var(--card)] border border-[var(--border)] space-y-3">
+          <h3 class="text-sm sm:text-base font-bold">伺服器 6 年折舊年限壓力測試（Note 3）</h3>
+          <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">
+            10-Q Note 3 揭露「電腦、網路及機具設備」毛帳面價值半年急膨至 <strong>1,014.61 億美元</strong>（淨 PP&amp;E 達 1,527.87 億，半年 +52.9%），採寬鬆的 <strong>6 年</strong>耐用年限。
+          </p>
+          <div class="p-3.5 rounded-lg border tint-warning text-xs sm:text-sm space-y-1.5">
+            <div class="font-bold text-[var(--warning)]">Michael Burry（12/15）折舊警示</div>
+            <p>隨 Nvidia 進入「一年一代」機櫃更迭（Hopper → Blackwell → Vera Rubin），若伺服器實際經濟壽命縮短為 <strong>4 年</strong>，AI 硬體折舊成本將<strong>額外暴增 50%</strong>——相當於單季再增<strong>約 15–20 億美元</strong>折舊費用，直接侵蝕約 7–9 個百分點營益率。</p>
+          </div>
+          <div class="grid grid-cols-3 gap-2 text-center pt-1">
+            <div class="p-2.5 rounded-lg tint-muted">
+              <div class="text-xs text-[var(--muted-foreground)]">Q2 單季折舊</div>
+              <div class="text-sm font-bold tabular-nums mt-0.5">41.69 億</div>
+              <div class="text-xs text-[var(--error)]">+144.7% YoY</div>
+            </div>
+            <div class="p-2.5 rounded-lg tint-muted">
+              <div class="text-xs text-[var(--muted-foreground)]">1H 累計折舊</div>
+              <div class="text-sm font-bold tabular-nums mt-0.5">73.25 億</div>
+              <div class="text-xs text-[var(--muted-foreground)]">逼近 FY26 全年</div>
+            </div>
+            <div class="p-2.5 rounded-lg tint-muted">
+              <div class="text-xs text-[var(--muted-foreground)]">年化折舊率</div>
+              <div class="text-sm font-bold tabular-nums mt-0.5">166.8 億</div>
+              <div class="text-xs text-[var(--warning)]">6 年估計壽命</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Chart 2: RPO Maturity Evolution -->
+      <div class="p-5 rounded-xl bg-[var(--card)] border border-[var(--border)] space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 class="text-sm sm:text-base font-bold">RPO 期限結構演進：總量季減 260 億 vs. 近期能見度創高</h3>
+            <p class="text-xs text-[var(--muted-foreground)] mt-0.5">總 RPO 失手共識 7.8%（隱含法規撤單 ~460–540 億），但 NTM RPO 逆勢大增 +10.9% 至 957 億美元</p>
+          </div>
+          <span class="text-xs font-mono px-2.5 py-1 rounded tint-warning border text-[var(--warning)]">90 天合約審查持續至 2027/2/17（MD&amp;A p.38）</span>
+        </div>
+
+        <div class="sm:hidden text-xs text-[var(--muted-foreground)]">← 左右滑動查看，點擊任一季度顯示明細 →</div>
+        <div class="relative w-full overflow-x-auto">
+          <div id="rpo-chart" class="min-w-[540px] w-full"></div>
+          <div id="rpo-tooltip" class="chart-tooltip"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 pt-2 border-t border-[var(--card-border)] text-xs sm:text-sm">
+          <div class="p-3 rounded-lg tint-muted">
+            <strong class="text-[var(--error)]">RPO 撤單橋接算式：</strong>Q1 期末 6,640 億 ＋ Q2 新簽 OCI 420 億 − Q2 認列營收 221 億 ＝ 理論 <strong>6,839 億+</strong> → 實際僅 <strong>6,380 億</strong>，反推因 BIS 11/19 新規移除之合約毛額至少 <strong>459 億美元</strong>（含例行軟體續約達 460–540 億）。
+          </div>
+          <div class="p-3 rounded-lg tint-muted">
+            <strong class="text-[var(--success)]">期限結構優化：</strong>NTM（0–12 月）RPO 由 863 億跳升至 <strong>957 億（15%）</strong>，覆蓋 FY27 全年 900 億+ 財測逾 100%；36 個月內（M1–36）RPO 季增 +125 億至 <strong>3,445 億（54%）</strong>，5 年以上長尾壓縮至 13%。
+          </div>
+        </div>
+      </div>
+
+      <!-- Guidance Summary Table -->
+      <div class="rounded-xl bg-[var(--card)] border border-[var(--border)] overflow-hidden">
+        <div class="px-5 py-3.5 border-b border-[var(--card-border)]">
+          <h3 class="text-sm font-bold">官方財測與投資人日中長期目標（Q3 FY27 – FY30）</h3>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="report-table w-full tabular-nums">
+            <thead>
+              <tr>
+                <th>期間</th>
+                <th>營收／雲端成長指引</th>
+                <th>獲利／EPS 指引</th>
+                <th>資本開支／現金流與關鍵假設</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="font-semibold">Q3 FY27</td>
+                <td>總營收 +36%–40% USD（<strong>233.8–240.7 億</strong>，勝共識 233.5 億）<br/>總雲端 +75%–81% USD（156.0–161.3 億）</td>
+                <td>Non-GAAP EPS <strong>2.03–2.11 美元</strong>（中位數 2.07 勝共識 2.02–2.03）</td>
+                <td>利息費用躍升至 <strong>18–20 億</strong>；稀釋股數 ~31.50 億股；Shackelford 爬坡壓抑營益率</td>
+              </tr>
+              <tr>
+                <td class="font-semibold">FY27 全年</td>
+                <td>重申總營收 <strong>&gt;900 億美元</strong>（+34%+ YoY；隱含 Q4 底線僅 ≥248.4 億）</td>
+                <td>Non-GAAP EPS <strong>&gt;8.10 美元</strong>（原 8.10；共識 8.15–8.16）</td>
+                <td>CapEx <strong>900–950 億</strong>（2H 須壓縮至 307–357 億）；淨 CapEx ~700 億；<strong>2H FCF 約 -50 億</strong>；年利息 69–71 億</td>
+              </tr>
+              <tr>
+                <td class="font-semibold">FY28 – FY30</td>
+                <td>FY30 總營收 <strong>≥2,250 億美元</strong>（FY26–30 CAGR &gt;35%）</td>
+                <td>FY30 Non-GAAP 營益率 <strong>≥40%</strong>、EPS <strong>≥21.00 美元</strong></td>
+                <td><strong>2H FY28 FCF 轉正</strong>；FY29 <strong>FCF ≥300 億</strong>、淨債／Adj. EBITDA <strong>&lt;3.5x</strong>（含租賃與供應商融資）</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 3: FORENSIC 10-Q & FUNDING LOOP ==================== -->
+    <section id="sec-forensic" class="section-anchor space-y-6">
+      <div class="flex flex-wrap items-end justify-between gap-2 border-b border-[var(--border)] pb-3">
+        <div>
+          <span class="text-xs font-mono text-[var(--muted-foreground)]">SECTION 03 · FORENSIC FORM 10-Q AUDIT</span>
+          <h2 class="text-xl font-bold mt-0.5">三、資本開支、現金流與 Form 10-Q 四大鑑識級揭露</h2>
+        </div>
+        <span class="text-xs text-[var(--muted-foreground)]">FY26–1H FY27 累計公開市場毛募資 880 億美元｜股本半年稀釋 +9.0%</span>
+      </div>
+
+      <!-- 2H FY27 Cash Flow Stress Test -->
+      <div class="p-5 rounded-xl bg-[var(--card)] border border-[var(--border)] space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="text-sm sm:text-base font-bold">2H FY27 自由現金流轉折壓力測試（從 1H -298 億收斂至 2H -50 億有多難？）</h3>
+          <span class="text-xs font-mono text-[var(--error)] font-semibold">Q2 預付款由 Q1 113.6 億驟降至 5.0 億</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+          <div class="p-3 rounded-lg border border-[var(--border)]">
+            <div class="text-[var(--muted-foreground)]">2H 總 CapEx 上限</div>
+            <div class="text-lg font-bold tabular-nums mt-0.5">307–357 億美元</div>
+            <div class="text-[var(--muted-foreground)] mt-0.5">較 Q2（308 億）季均大砍 42%–50%</div>
+          </div>
+          <div class="p-3 rounded-lg border border-[var(--border)]">
+            <div class="text-[var(--muted-foreground)]">達標 -50 億 FCF 所需 OCF</div>
+            <div class="text-lg font-bold tabular-nums mt-0.5">257–307 億美元</div>
+            <div class="text-[var(--muted-foreground)] mt-0.5">季均須 128–153 億（1H 核心季均 88.2 億）</div>
+          </div>
+          <div class="p-3 rounded-lg border tint-warning">
+            <div class="text-[var(--muted-foreground)]">預估淨預付款缺口</div>
+            <div class="text-lg font-bold tabular-nums text-[var(--warning)] mt-0.5">27–97 億美元</div>
+            <div class="text-[var(--muted-foreground)] mt-0.5">假設 2H 核心 OCF 隨 EBITDA 升至 210–230 億</div>
+          </div>
+          <div class="p-3 rounded-lg border tint-error">
+            <div class="text-[var(--muted-foreground)]">若 65 億流動退款集中於 2H</div>
+            <div class="text-lg font-bold tabular-nums text-[var(--error)] mt-0.5">須 92–162 億毛預付</div>
+            <div class="text-[var(--muted-foreground)] mt-0.5">中樞 ~125 億；美國大客戶偏好 BYOH 非預付</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Clickable SVG Funding Loop Diagram -->
+      <div class="p-5 rounded-xl bg-[var(--card)] border border-[var(--border)] space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 class="text-sm sm:text-base font-bold">互動式 AI 資金循環與 10-Q 風險傳導圖（點擊任一節點查看鑑識詳解）</h3>
+            <p class="text-xs text-[var(--muted-foreground)] mt-0.5">拆解 Q2 FY27–Q4 FY28 剩餘 ~6 GW（2,200 億美元）資金橋樑與兩大 10-Q 衝擊</p>
+          </div>
+          <span class="text-xs font-mono text-[var(--link)]">點擊下方方塊互動 ▾</span>
+        </div>
+
+        <div class="sm:hidden text-xs text-[var(--muted-foreground)]">← 左右滑動架構圖，點擊任意方塊查看鑑識解說 →</div>
+        <div class="w-full overflow-x-auto">
+          <svg id="funding-svg" viewBox="0 0 928 380" class="w-full min-w-[700px] h-auto select-none" role="img" aria-label="Oracle AI 資金循環與 10-Q 風險傳導架構圖">
+            <defs>
+              <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--muted-foreground)" />
+              </marker>
+              <marker id="arr-err" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--error)" />
+              </marker>
+              <marker id="arr-warn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--warning)" />
+              </marker>
+            </defs>
+
+            <!-- Connectors: Left Total Need -> Middle 4 Funding Pillars -->
+            <path d="M 210 142 C 242 142, 242 60, 271 60" stroke="var(--muted-foreground)" stroke-width="1.5" fill="none" marker-end="url(#arr)" />
+            <path d="M 210 164 C 242 164, 242 150, 271 150" stroke="var(--muted-foreground)" stroke-width="1.5" fill="none" marker-end="url(#arr)" />
+            <path d="M 210 186 C 242 186, 242 236, 271 236" stroke="var(--muted-foreground)" stroke-width="1.5" fill="none" marker-end="url(#arr)" />
+            <path d="M 210 208 C 242 208, 242 323, 271 323" stroke="var(--muted-foreground)" stroke-width="1.5" fill="none" marker-end="url(#arr)" />
+
+            <!-- Shock connectors: 10-Q Bombshells -> Funding Pillars -->
+            <path d="M 558 150 L 498 150" stroke="var(--error)" stroke-width="2" stroke-dasharray="4 3" fill="none" marker-end="url(#arr-err)" />
+            <path d="M 558 236 L 498 236" stroke="var(--warning)" stroke-width="2" stroke-dasharray="4 3" fill="none" marker-end="url(#arr-warn)" />
+
+            <!-- Leverage & Credit Feedback Connectors -->
+            <path d="M 493 323 L 553 323" stroke="var(--muted-foreground)" stroke-width="1.5" fill="none" marker-end="url(#arr)" />
+            <path d="M 730 274 L 730 286" stroke="var(--warning)" stroke-width="1.8" fill="none" marker-end="url(#arr-warn)" />
+            <path d="M 902 62 L 916 62 L 916 323 L 907 323" stroke="var(--error)" stroke-width="1.8" fill="none" marker-end="url(#arr-err)" />
+
+            <!-- Node: Total Need -->
+            <g class="svg-node selected" data-node="need">
+              <rect x="16" y="118" width="194" height="114" rx="10" fill="var(--content)" stroke="var(--primary)" stroke-width="2" />
+              <text x="113" y="148" text-anchor="middle" font-size="12" font-weight="700" fill="var(--primary)">剩餘 ~6 GW 建置需求</text>
+              <text x="113" y="176" text-anchor="middle" font-size="18" font-weight="800" fill="var(--foreground)">2,200 億美元</text>
+              <text x="113" y="199" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">Q2 FY27 – Q4 FY28</text>
+              <text x="113" y="218" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">含約 900 億內部 OCF 自籌</text>
+            </g>
+
+            <!-- Node: BYOH -->
+            <g class="svg-node" data-node="byoh">
+              <rect x="275" y="26" width="218" height="68" rx="8" fill="var(--content)" stroke="var(--border)" stroke-width="1.5" />
+              <text x="384" y="51" text-anchor="middle" font-size="13" font-weight="700" fill="var(--foreground)">1. 客戶自備硬體（BYOH）450 億</text>
+              <text x="384" y="73" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">免 CapEx｜每 GW 營收低 ~30%</text>
+            </g>
+
+            <!-- Node: Prepayments -->
+            <g class="svg-node" data-node="prepay">
+              <rect x="275" y="114" width="218" height="72" rx="8" fill="var(--content)" stroke="var(--error)" stroke-width="1.5" />
+              <text x="384" y="141" text-anchor="middle" font-size="13" font-weight="700" fill="var(--foreground)">2. 客戶預付款支柱 400 億</text>
+              <text x="384" y="162" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">計入 OCF 美化 FCF｜高度波動</text>
+              <text x="384" y="179" text-anchor="middle" font-size="12" fill="var(--error)">33.25% 遭退款衝擊</text>
+            </g>
+
+            <!-- Node: Vendor Financing -->
+            <g class="svg-node" data-node="vendor">
+              <rect x="275" y="202" width="218" height="68" rx="8" fill="var(--content)" stroke="var(--warning)" stroke-width="1.5" />
+              <text x="384" y="227" text-anchor="middle" font-size="13" font-weight="700" fill="var(--foreground)">3. 供應商融資支柱 250 億</text>
+              <text x="384" y="249" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">計入 CFF｜實質新增計息擔保債</text>
+            </g>
+
+            <!-- Node: Q2 Final Raise -->
+            <g class="svg-node" data-node="raise">
+              <rect x="275" y="290" width="218" height="66" rx="8" fill="var(--content)" stroke="var(--border)" stroke-width="1.5" />
+              <text x="384" y="315" text-anchor="middle" font-size="13" font-weight="700" fill="var(--foreground)">Q2 最終公開募資 200 億</text>
+              <text x="384" y="337" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">100 億股（1H +9%）＋100 億債 7.77%</text>
+            </g>
+
+            <!-- Node: Shock 133B Refund -->
+            <g class="svg-node" data-node="refund">
+              <rect x="558" y="110" width="344" height="78" rx="8" fill="var(--content)" stroke="var(--error)" stroke-width="2" />
+              <text x="730" y="135" text-anchor="middle" font-size="13" font-weight="700" fill="var(--error)">炸彈一：BIS 11/19 新規 → 133 億退款負債</text>
+              <text x="730" y="156" text-anchor="middle" font-size="12" fill="var(--foreground)">65 億流動＋68 億非流動（佔累計收集 80.8%）</text>
+              <text x="730" y="175" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">營運資金轉負 -20.5 億｜死線 2027/2/17</text>
+            </g>
+
+            <!-- Node: Shock 157B Nvidia -->
+            <g class="svg-node" data-node="nvidia">
+              <rect x="558" y="200" width="344" height="74" rx="8" fill="var(--content)" stroke="var(--warning)" stroke-width="2" />
+              <text x="730" y="224" text-anchor="middle" font-size="13" font-weight="700" fill="var(--warning)">炸彈二：Nvidia 157 億 5.50% 擔保 DDTL</text>
+              <text x="730" y="245" text-anchor="middle" font-size="12" fill="var(--foreground)">佔供應商融資 62.8%｜5 年 20 期非循環攤還</text>
+              <text x="730" y="263" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">設備第一順位留置權→次順位化 1,250 億無擔保債</text>
+            </g>
+
+            <!-- Node: Leverage Iceberg -->
+            <g class="svg-node" data-node="leverage">
+              <rect x="558" y="26" width="344" height="72" rx="8" fill="var(--content)" stroke="var(--error)" stroke-width="1.5" />
+              <text x="730" y="51" text-anchor="middle" font-size="13" font-weight="700" fill="var(--foreground)">真實槓桿總覽：5,130.5 億美元承諾</text>
+              <text x="730" y="72" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">表內 1,878.5 億＋表外租賃 2,630 億＋採購 622 億</text>
+              <text x="730" y="89" text-anchor="middle" font-size="12" fill="var(--error)">債價 78.2 美分｜5Y CDS 373.9 bps</text>
+            </g>
+
+            <!-- Bottom caption node -->
+            <g class="svg-node" data-node="leverage">
+              <rect x="558" y="290" width="344" height="66" rx="8" fill="var(--content)" stroke="var(--border)" stroke-width="1.5" />
+              <text x="730" y="315" text-anchor="middle" font-size="13" font-weight="700" fill="var(--foreground)">債市反制與信評懸崖（Fallen Angel）</text>
+              <text x="730" y="337" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">S&amp;P BBB- 僅距垃圾 1 檔｜1,200 億 IG 指數風險</text>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Node Inspector Panel -->
+        <div id="node-detail" class="p-4 rounded-lg border border-[var(--border)] bg-[var(--content)] text-xs sm:text-sm"></div>
+      </div>
+
+      <!-- 4 Forensic 10-Q Deep Dive Tabs -->
+      <div class="rounded-xl bg-[var(--card)] border border-[var(--border)] overflow-hidden">
+        <div class="px-4 sm:px-5 pt-4 border-b border-[var(--card-border)]">
+          <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-3" role="tablist" aria-label="10-Q 四大鑑識分頁">
+            <button type="button" data-forensic-tab="refund" class="seg-btn active whitespace-nowrap text-xs px-3 py-1.5 rounded-md border border-[var(--border)] cursor-pointer">（a）133 億退款負債（Note 1/6）</button>
+            <button type="button" data-forensic-tab="nvidia" class="seg-btn whitespace-nowrap text-xs px-3 py-1.5 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] cursor-pointer">（b）157 億 Nvidia 貸款（Note 4）</button>
+            <button type="button" data-forensic-tab="bondfv" class="seg-btn whitespace-nowrap text-xs px-3 py-1.5 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] cursor-pointer">（c）債價 78.2 美分與新債高息（Note 2/4）</button>
+            <button type="button" data-forensic-tab="leases" class="seg-btn whitespace-nowrap text-xs px-3 py-1.5 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] cursor-pointer">（d）5,130.5 億表內外槓桿（Note 7）</button>
+          </div>
+        </div>
+        <div id="forensic-content" class="p-5"></div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 4: EARNINGS CALL & SAY-VS-FILE ==================== -->
+    <section id="sec-call" class="section-anchor space-y-6">
+      <div class="flex flex-wrap items-end justify-between gap-2 border-b border-[var(--border)] pb-3">
+        <div>
+          <span class="text-xs font-mono text-[var(--muted-foreground)]">SECTION 04 · EARNINGS CALL &amp; CREDIBILITY AUDIT</span>
+          <h2 class="text-xl font-bold mt-0.5">四、Q2 FY27 電話會管理層解析與「言行落差」審計</h2>
+        </div>
+        <span class="text-xs text-[var(--muted-foreground)]">47 分鐘法說會｜4 位出席高層｜7 位華爾街分析師 Q&amp;A</span>
+      </div>
+
+      <!-- Governance Strip -->
+      <div class="p-4 rounded-xl bg-[var(--card)] border border-[var(--border)] grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+        <div class="space-y-1">
+          <div class="text-xs font-mono text-[var(--muted-foreground)]">出席高層陣容（機構化接班）</div>
+          <div class="font-semibold">雙 CEO：Clay Magouyrk（基建）／Mike Sicilia（應用）</div>
+          <div class="text-[var(--muted-foreground)]">新任 CFO <strong>Hilary Maxson</strong>（前施耐德電機 CFO、AES 12 年能源融資老將）主導全場財務攻防；新 IR Bill Choi。</div>
+        </div>
+        <div class="space-y-1 border-t md:border-t-0 md:border-l border-[var(--card-border)] pt-3 md:pt-0 md:pl-4">
+          <div class="text-xs font-mono text-[var(--warning)]">Larry Ellison 連續第 3 季缺席</div>
+          <div class="font-semibold">新聞稿通篇零高層引語（Safra Catz 亦缺席）</div>
+          <div class="text-[var(--muted-foreground)]">刻意去個人化以配合債市溝通紀律（Gloom 語氣信心分由 0.84 降至 0.76）。</div>
+        </div>
+        <div class="space-y-1 border-t md:border-t-0 md:border-l border-[var(--card-border)] pt-3 md:pt-0 md:pl-4">
+          <div class="text-xs font-mono text-[var(--success)]">內部人偏多訊號（10-Q Item 5）</div>
+          <div class="font-semibold">Ellison 終止 5,000 萬股減持計畫（0 股賣出）</div>
+          <div class="text-[var(--muted-foreground)]">2026/6/22 設立 10b5-1 計畫，9/12 正式終止未售一股（內部人合計持股 37.29%）。</div>
+        </div>
+      </div>
+
+      <!-- Switch between Operational Strengths & Say-vs-File Credibility Audit -->
+      <div class="rounded-xl bg-[var(--card)] border border-[var(--border)] overflow-hidden">
+        <div class="px-5 py-3.5 border-b border-[var(--card-border)] flex flex-wrap items-center justify-between gap-2">
+          <h3 class="text-sm sm:text-base font-bold">管理層敘事雙面檢驗：實戰證據 vs. 10-Q 言行落差</h3>
+          <div class="flex gap-1.5">
+            <button type="button" data-call-view="audit" class="seg-btn active text-xs px-3 py-1.5 rounded-md border border-[var(--border)] cursor-pointer">四大言行落差（Say vs. File）</button>
+            <button type="button" data-call-view="strengths" class="seg-btn text-xs px-3 py-1.5 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] cursor-pointer">四大實戰營運證據</button>
+          </div>
+        </div>
+        <div id="call-view-container" class="p-5"></div>
+      </div>
+
+      <!-- 7 Analyst Q&A Accordion / Cards -->
+      <div class="rounded-xl bg-[var(--card)] border border-[var(--border)] overflow-hidden">
+        <div class="px-5 py-3.5 border-b border-[var(--card-border)] flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 class="text-sm sm:text-base font-bold">七大華爾街分析師 Q&amp;A 攻防全景（點擊展開詳解）</h3>
+            <p class="text-xs text-[var(--muted-foreground)] mt-0.5">值得留意：全場無任何分析師當面追問毛利率暴跌或 2,630 億美元表外租賃</p>
+          </div>
+          <button id="toggle-all-qa" type="button" class="text-xs px-2.5 py-1 rounded border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer">展開全部</button>
+        </div>
+        <div id="qa-list" class="divide-y divide-[var(--card-border)]"></div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 5: MARKET, CREDIT, OPENAI & PEER VALUATION ==================== -->
+    <section id="sec-market" class="section-anchor space-y-6">
+      <div class="flex flex-wrap items-end justify-between gap-2 border-b border-[var(--border)] pb-3">
+        <div>
+          <span class="text-xs font-mono text-[var(--muted-foreground)]">SECTION 05 · MARKET DISCONNECT &amp; PEER VALUATION</span>
+          <h2 class="text-xl font-bold mt-0.5">五、股債分歧、OpenAI 尾端風險與同業估值對比</h2>
+        </div>
+        <span class="text-xs text-[var(--muted-foreground)]">借錢的暴漲 +9.86%｜放貸的（NVDA）破底 -3.56%｜債市 CDS 僅收窄 3.5 bps</span>
+      </div>
+
+      <!-- Equity vs Credit vs Wall Street Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="p-4 rounded-xl bg-[var(--card)] border border-[var(--border)] space-y-2 text-xs sm:text-sm">
+          <div class="text-xs font-mono font-bold text-[var(--success)]">股權端：軋空助推＋仍套牢於增發價下</div>
+          <p class="text-[var(--muted-foreground)]">
+            自 2025/9 高點 345.72 美元暴跌 -73.3% 至 92.27 美元低點後，融券達 <strong>5,126 萬股（佔流通股 2.62%，居大型雲商之首）</strong>。12/15 逆勢爆量（2.56x）大漲 +9.86% 收 <strong>108.32 美元</strong>，但仍低於 11/2 增發價 116 美元，晚間 FT 報導後盤後已回吐至 107.00 美元。
+          </p>
+        </div>
+        <div class="p-4 rounded-xl bg-[var(--card)] border border-[var(--border)] space-y-2 text-xs sm:text-sm">
+          <div class="text-xs font-mono font-bold text-[var(--error)]">信用端：373.9 bps 垃圾債定價與 IG 懸崖</div>
+          <p class="text-[var(--muted-foreground)]">
+            5Y CDS 由 2025 年中 &lt;50 bps 飆破 400 bps，12/15 大漲當日僅微縮 3.5 bps 至 <strong>373.9 bps（隱含 5 年違約率 ~30%）</strong>。S&amp;P <strong>BBB-</strong> 距垃圾級僅 1 檔、Moody's <strong>Baa2 負面</strong>；一旦失守投資級，將引爆約 <strong>1,200 億美元</strong>指數債強制拋售。
+          </p>
+        </div>
+        <div class="p-4 rounded-xl bg-[var(--card)] border border-[var(--border)] space-y-2 text-xs sm:text-sm">
+          <div class="text-xs font-mono font-bold text-[var(--warning)]">賣方共識陷阱：多數撰於 FT 報導之前</div>
+          <p class="text-[var(--muted-foreground)]">
+            43 位分析師均價仍高達 <strong>208.33 美元（+92%）</strong>（Guggenheim 400、Bernstein 331），但多撰於 12/15 晚間 133 億退款報導前。且財報後已有 <strong>5 家機構逆勢降標</strong>：JMP 205、Morningstar 191、大摩 175、Jefferies 165、Baird 150。
+          </p>
+        </div>
+      </div>
+
+      <!-- OpenAI vs Anthropic vs CoreWeave -->
+      <div class="p-5 rounded-xl bg-[var(--card)] border border-[var(--border)] grid grid-cols-1 lg:grid-cols-2 gap-5 text-xs sm:text-sm">
+        <div class="space-y-2">
+          <h3 class="text-sm font-bold text-[var(--error)]">OpenAI 單一對手方尾端風險（約佔 RPO 47%／3,000 億）</h3>
+          <p class="text-[var(--muted-foreground)]">
+            雖於 2026/3 以 8,520 億估值募資 1,220 億美元，但 FT 取得簡報顯示 OpenAI 2025 年營業虧損達 209 億、預估 <strong>2026–2030 年累計 FCF 高達 -2,780 億美元</strong>（資金 2028 年耗盡）。WSJ 12 月初更披露其年化營收停滯於 <strong>500 億美元（落後 Q4 目標 20%）</strong>、企業版落後 42%；反觀已上市勁敵 <strong>Anthropic（ANT）</strong>年化營收衝上 <strong>810 億</strong>且實現正向 FCF +22 億。若 OpenAI 2027–28 年 IPO 遇阻，資產負債表最薄弱的 Oracle 將首當其衝。
+          </p>
+        </div>
+        <div class="space-y-2 border-t lg:border-t-0 lg:border-l border-[var(--card-border)] pt-4 lg:pt-0 lg:pl-5">
+          <h3 class="text-sm font-bold text-[var(--success)]">多元化突圍 vs. Neocloud（CoreWeave）傳染防線</h3>
+          <p class="text-[var(--muted-foreground)]">
+            OCI 以年化逾 400 億穩居全球第四大雲商（市佔 ~4%），藉由 <strong>Google TPU 導入、Meta 逾 10 萬顆 GPU、多雲資料庫 +208%</strong> 加速稀釋 OpenAI 依賴。且相較債息破 14.9%、CDS 破 <strong>1,400 bps</strong>、Altman Z-Score 僅 0.2 的 CoreWeave，Oracle 具備 <strong>348.2 億核心 OCF</strong> 軟體護城河；但須防範 2027 年若 CoreWeave 債務重組引發的 AI 雲債市無差別信用傳染。
+          </p>
+        </div>
+      </div>
+
+      <!-- Interactive Peer Valuation Table -->
+      <div class="rounded-xl bg-[var(--card)] border border-[var(--border)] overflow-hidden">
+        <div class="px-5 py-3.5 border-b border-[var(--card-border)] flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h3 class="text-sm sm:text-base font-bold">超大規模雲端與 AI 基建同業估值橫向對比</h3>
+            <p class="text-xs text-[var(--muted-foreground)] mt-0.5">切換 ORCL 債務口徑，直觀檢驗「12 倍預估本益比」背後的表外租賃實質折價</p>
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            <button type="button" data-peer-basis="standard" class="seg-btn active text-xs px-3 py-1.5 rounded-md border border-[var(--border)] cursor-pointer">標準表內口徑（EV/EBITDA 12.10x）</button>
+            <button type="button" data-peer-basis="adjusted" class="seg-btn text-xs px-3 py-1.5 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] cursor-pointer">含半數表外租約口徑（~15.5x–15.9x）</button>
+          </div>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="report-table w-full tabular-nums">
+            <thead>
+              <tr>
+                <th>關鍵估值與財務指標</th>
+                <th class="text-right">Oracle (ORCL)</th>
+                <th class="text-right">Microsoft (MSFT)</th>
+                <th class="text-right">Amazon (AMZN)</th>
+                <th class="text-right">Alphabet (GOOGL)</th>
+                <th class="text-right">CoreWeave (CRWV)</th>
+                <th class="text-right">Nvidia (NVDA)</th>
+              </tr>
+            </thead>
+            <tbody id="peer-tbody"></tbody>
+          </table>
+        </div>
+        <div id="peer-footnote" class="px-5 py-3 text-xs text-[var(--muted-foreground)] bg-[var(--content)] border-t border-[var(--card-border)]"></div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 6: SCENARIO MODELER & WATCHLIST ==================== -->
+    <section id="sec-scenarios" class="section-anchor space-y-6">
+      <div class="flex flex-wrap items-end justify-between gap-2 border-b border-[var(--border)] pb-3">
+        <div>
+          <span class="text-xs font-mono text-[var(--muted-foreground)]">SECTION 06 · SCENARIO MODELER &amp; ACTIONABLE WATCHLIST</span>
+          <h2 class="text-xl font-bold mt-0.5">六、互動情境估值模型與未來 6 個月關鍵紅線</h2>
+        </div>
+        <span class="text-xs text-[var(--muted-foreground)]">拖動情境權重滑桿即時模擬機率加權目標價</span>
+      </div>
+
+      <!-- Interactive Scenario Calculator -->
+      <div class="p-5 rounded-xl bg-[var(--card)] border border-[var(--border)] space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h3 class="text-sm sm:text-base font-bold">Bull / Base / Bear 機率加權估值模擬器（12–18 個月）</h3>
+            <p class="text-xs text-[var(--muted-foreground)] mt-0.5">報告基準權重：多頭 25%（197.5）｜基準 50%（125.0）｜空頭 25%（75.0）</p>
+          </div>
+          <button id="reset-weights" type="button" class="text-xs px-3 py-1.5 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer">重設報告基準權重</button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-center">
+          <!-- Sliders -->
+          <div class="lg:col-span-7 space-y-3.5">
+            <div class="space-y-1">
+              <div class="flex justify-between text-xs">
+                <label for="w-bull" class="font-semibold text-[var(--success)]">多頭情境權重（目標中樞 197.5 美元｜區間 175–220）</label>
+                <span id="w-bull-val" class="font-mono font-bold tabular-nums">25%</span>
+              </div>
+              <input id="w-bull" type="range" min="0" max="100" value="25" class="w-full accent-[var(--success)]" />
+            </div>
+            <div class="space-y-1">
+              <div class="flex justify-between text-xs">
+                <label for="w-base" class="font-semibold text-[var(--warning)]">基準情境權重（目標中樞 125.0 美元｜區間 105–145）</label>
+                <span id="w-base-val" class="font-mono font-bold tabular-nums">50%</span>
+              </div>
+              <input id="w-base" type="range" min="0" max="100" value="50" class="w-full accent-[var(--warning)]" />
+            </div>
+            <div class="space-y-1">
+              <div class="flex justify-between text-xs">
+                <label for="w-bear" class="font-semibold text-[var(--error)]">空頭情境權重（目標中樞 75.0 美元｜區間 65–85）</label>
+                <span id="w-bear-val" class="font-mono font-bold tabular-nums">25%</span>
+              </div>
+              <input id="w-bear" type="range" min="0" max="100" value="25" class="w-full accent-[var(--error)]" />
+            </div>
+            <div class="text-xs text-[var(--muted-foreground)]">
+              註：系統自動依三項滑桿相對比例歸一化為 100% 計算；空頭左尾跌幅達 -22% 至 -40%，不對稱風險仍須嚴控。
+            </div>
+          </div>
+
+          <!-- Readout & Price Range Bar -->
+          <div class="lg:col-span-5 p-4 rounded-lg bg-[var(--content)] border border-[var(--border)] space-y-3">
+            <div class="flex items-baseline justify-between">
+              <span class="text-xs text-[var(--muted-foreground)]">機率加權公允價值</span>
+              <span id="implied-return" class="text-xs font-mono font-bold text-[var(--success)]">+20.6%</span>
+            </div>
+            <div id="fair-value" class="text-3xl font-extrabold tabular-nums tracking-tight">130.6 美元</div>
+            <div class="text-xs text-[var(--muted-foreground)] tabular-nums">對照 12/15 收盤 108.32 美元｜11/2 增發價 116.00 美元</div>
+
+            <!-- Visual Price Bar 50 -> 230 -->
+            <div class="pt-3 space-y-1.5">
+              <div class="relative h-3 rounded-full bg-[var(--border)] overflow-visible">
+                <!-- Bear 65-85 -->
+                <div class="absolute top-0 bottom-0 rounded-l-full opacity-45" style="left:8.3%; width:11.1%; background: var(--error);"></div>
+                <!-- Base 105-145 -->
+                <div class="absolute top-0 bottom-0 opacity-45" style="left:30.6%; width:22.2%; background: var(--warning);"></div>
+                <!-- Bull 175-220 -->
+                <div class="absolute top-0 bottom-0 rounded-r-full opacity-45" style="left:69.4%; width:25%; background: var(--success);"></div>
+                <!-- Current 108.32 marker -->
+                <div title="現價 108.32" class="absolute -top-1 w-0.5 h-5 bg-[var(--foreground)]" style="left:32.4%;"></div>
+                <!-- Fair Value Marker -->
+                <div id="fv-marker" class="absolute -top-1.5 w-3 h-6 -ml-1.5 rounded bg-[var(--primary)] border-2 border-[var(--card)] transition-[left] duration-150" style="left:44.8%;"></div>
+              </div>
+              <div class="flex justify-between text-xs font-mono text-[var(--muted-foreground)] tabular-nums">
+                <span>65 空頭</span>
+                <span>108 現價</span>
+                <span>145 基準上緣</span>
+                <span>220 多頭</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scenario Assumption Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2 border-t border-[var(--card-border)] text-xs sm:text-sm">
+          <div class="p-4 rounded-lg border tint-success space-y-2">
+            <div class="flex justify-between items-center">
+              <span class="font-bold text-[var(--success)]">多頭情境（25%）</span>
+              <span class="font-mono font-bold tabular-nums">175–220 美元</span>
+            </div>
+            <ul class="space-y-1 list-disc pl-4 text-xs text-[var(--foreground)]">
+              <li>2H FY27 FCF 收斂至 -50 億內，新單預付與 BYOH 完美對沖 133 億退款。</li>
+              <li>2027/2/17 BIS 死線無新增撤單；Shackelford 準時交付 Vera Rubin。</li>
+              <li>OpenAI 啟動 IPO 化解集中度陰霾；5Y CDS 回落至 200 bps 以下。</li>
+              <li>FY28E EPS 11.5–12.5 美元 × 15–18x P/E。</li>
+            </ul>
+          </div>
+          <div class="p-4 rounded-lg border tint-warning space-y-2">
+            <div class="flex justify-between items-center">
+              <span class="font-bold text-[var(--warning)]">基準情境（50%）</span>
+              <span class="font-mono font-bold tabular-nums">105–145 美元</span>
+            </div>
+            <ul class="space-y-1 list-disc pl-4 text-xs text-[var(--foreground)]">
+              <li>OCI 高雙位數成長但溫和降速，FY27 營收 900–920 億、EPS 8.15–8.40。</li>
+              <li>133 億退款與折舊攀升令 <strong>FCF 轉正延後 1–2 季至 FY29 初</strong>。</li>
+              <li>艱險守住 BBB-／Baa2，但 CDS 徘徊 250–380 bps；未再發股稀釋。</li>
+              <li>FY28E EPS 10.5–11.0 美元 × 10–13x 槓桿折價倍數。</li>
+            </ul>
+          </div>
+          <div class="p-4 rounded-lg border tint-error space-y-2">
+            <div class="flex justify-between items-center">
+              <span class="font-bold text-[var(--error)]">空頭情境（25%）</span>
+              <span class="font-mono font-bold tabular-nums">65–85 美元</span>
+            </div>
+            <ul class="space-y-1 list-disc pl-4 text-xs text-[var(--foreground)]">
+              <li>OpenAI 成長持續失速重談合約，或 CoreWeave 違約引爆信用恐慌。</li>
+              <li>2027/2/17 爆發第二波東南亞撤單退款，被迫再度高息發債或低價增發。</li>
+              <li><strong>S&amp;P 降至 BB+ 且 Moody's 跟進</strong>，觸發 1,200 億投資級指數拋售。</li>
+              <li>回歸扣除 AI 高風險業務之軟體本業與淨負債殘值。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6-Month Actionable Red-Line Timeline -->
+      <div class="p-5 rounded-xl bg-[var(--card)] border border-[var(--border)] space-y-4">
+        <h3 class="text-sm sm:text-base font-bold">未來 6 個月六大關鍵催化劑與紅線監測時間軸</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5 text-xs sm:text-sm">
+          <div class="p-3.5 rounded-lg border border-[var(--border)] bg-[var(--content)] space-y-1">
+            <div class="font-mono text-xs font-bold text-[var(--warning)]">01 · 2026 年 12 月 16 日（即刻測試）</div>
+            <div class="font-semibold">133 億退款首次正規盤定價</div>
+            <p class="text-xs text-[var(--muted-foreground)]">觀察美股開盤能否守穩 100 美元心理支撐，及 5Y CDS 會否因 FT 報導再度衝破 400 bps。</p>
+          </div>
+          <div class="p-3.5 rounded-lg border border-[var(--border)] bg-[var(--content)] space-y-1">
+            <div class="font-mono text-xs font-bold text-[var(--primary)]">02 · 2027 年 1 月</div>
+            <div class="font-semibold">Shackelford Vera Rubin 交付與 FOMC</div>
+            <p class="text-xs text-[var(--muted-foreground)]">驗證跨世代機櫃交付口碑；1/10 關聯規則暫緩期滿與聯準會利率路徑（升息機率定價 ~85%）考驗再融資利差。</p>
+          </div>
+          <div class="p-3.5 rounded-lg border tint-error space-y-1">
+            <div class="font-mono text-xs font-bold text-[var(--error)]">03 · 2027 年 2 月 17 日（首要法規紅線）</div>
+            <div class="font-semibold">BIS §744.24 90 天許可證合規死線</div>
+            <p class="text-xs text-[var(--muted-foreground)]">檢驗新加坡、馬來西亞、印尼、泰國與巴西剩餘合約能否過關，抑或引爆第二波 RPO 剔除與額外現金退款。</p>
+          </div>
+          <div class="p-3.5 rounded-lg border tint-warning space-y-1">
+            <div class="font-mono text-xs font-bold text-[var(--warning)]">04 · 2027 年 3 月 11 日（終極財報驗證）</div>
+            <div class="font-semibold">Q3 FY27 財報三大紅線</div>
+            <p class="text-xs text-[var(--muted-foreground)]">總 RPO 須重返 <strong>6,600 億+</strong>；CapEx 回落至 160–180 億且 FCF 收斂至 <strong>-30 億內</strong>；核查 65 億退款進度與 Nvidia 157 億動用率。</p>
+          </div>
+          <div class="p-3.5 rounded-lg border border-[var(--border)] bg-[var(--content)] space-y-1">
+            <div class="font-mono text-xs font-bold text-[var(--primary)]">05 · 每日高頻監控（信用生命線）</div>
+            <div class="font-semibold">5Y CDS 250 / 450 bps 雙向界線</div>
+            <p class="text-xs text-[var(--muted-foreground)]"><strong>250 bps 以下</strong>視為右側轉多訊號；<strong>450 bps 以上</strong>為信用危機警報；同步盯緊 Note 2 債價能否自 78.2 美分反彈與信評回應。</p>
+          </div>
+          <div class="p-3.5 rounded-lg border border-[var(--border)] bg-[var(--content)] space-y-1">
+            <div class="font-mono text-xs font-bold text-[var(--primary)]">06 · 2027 上半年（對手方與傳染）</div>
+            <div class="font-semibold">OpenAI IPO 進度與 CoreWeave 風險</div>
+            <p class="text-xs text-[var(--muted-foreground)]">追蹤 OpenAI 營收能否突破 500 億瓶頸，並防範 CoreWeave（CDS &gt;1,400 bps）若爆發違約對 AI 雲債市的無差別外溢。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 7: SOURCES ==================== -->
+    <section id="sec-sources" class="section-anchor">
+      <details class="rounded-xl bg-[var(--card)] border border-[var(--border)] overflow-hidden">
+        <summary class="px-5 py-4 cursor-pointer font-bold text-sm sm:text-base flex items-center justify-between select-none hover:bg-[var(--content)]">
+          <span>七、完整資料來源與 SEC 原始引註（16 組官方申報、逐字稿與權威媒體連結）</span>
+          <span class="text-xs font-normal text-[var(--muted-foreground)]">點擊展開／收合</span>
+        </summary>
+        <div class="px-5 pb-5 pt-2 border-t border-[var(--card-border)] grid grid-cols-1 md:grid-cols-2 gap-4 text-xs text-[var(--muted-foreground)]">
+          <div class="space-y-2">
+            <div class="font-bold text-[var(--foreground)]">SEC 官方申報與公司簡報</div>
+            <ul class="space-y-1.5 list-disc pl-4">
+              <li><a class="text-[var(--link)] hover:underline" href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm" target="_blank" rel="noopener">Oracle Q2 FY27 Form 10-Q（2026/12/15 申報，Note 1–12 &amp; MD&amp;A）</a></li>
+              <li><a class="text-[var(--link)] hover:underline" href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm" target="_blank" rel="noopener">Oracle Q2 FY27 Form 8-K / EX-99.1 財報新聞稿（2026/12/14）</a></li>
+              <li><a class="text-[var(--link)] hover:underline" href="https://s23.q4cdn.com/440135859/files/content_files/Q2-FY27-Oracle-Earnings-Slides.pdf" target="_blank" rel="noopener">Oracle Q2 FY27 官方簡報 PDF（Slides 5–22）</a></li>
+              <li><a class="text-[var(--link)] hover:underline" href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538dex991.htm" target="_blank" rel="noopener">Oracle 2026 投資人日 Form 8-K（2026/10/28）</a></li>
+              <li><a class="text-[var(--link)] hover:underline" href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm" target="_blank" rel="noopener">Q1 FY27 Form 10-Q</a> · <a class="text-[var(--link)] hover:underline" href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm" target="_blank" rel="noopener">FY26 Form 10-K</a> · <a class="text-[var(--link)] hover:underline" href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526142939/d132760dex991.htm" target="_blank" rel="noopener">CFO Maxson 任命 8-K</a></li>
+            </ul>
+            <div class="font-bold text-[var(--foreground)] pt-2">Q2 FY27 電話會議逐字稿</div>
+            <ul class="space-y-1.5 list-disc pl-4">
+              <li><a class="text-[var(--link)] hover:underline" href="https://www.fool.com/earnings/call-transcripts/2026/12/15/oracle-orcl-q2-2027-earnings-call-transcript/" target="_blank" rel="noopener">The Motley Fool — Q2 FY27 Earnings Call Transcript</a></li>
+              <li><a class="text-[var(--link)] hover:underline" href="https://gloom.sh/stocks/orcl/transcripts/q2-2027" target="_blank" rel="noopener">Gloom — Full Transcript &amp; Sentiment Analysis</a></li>
+              <li><a class="text-[var(--link)] hover:underline" href="https://seekingalpha.com/article/4977799-oracle-corporation-orcl-q2-2027-earnings-call-transcript" target="_blank" rel="noopener">Seeking Alpha</a> · <a class="text-[var(--link)] hover:underline" href="https://www.investing.com/news/transcripts/earnings-call-transcript-oracle-tops-q2-2027-estimates-as-cloud-growth-accelerates-93CH-5086060" target="_blank" rel="noopener">Investing.com Transcript</a></li>
+            </ul>
+          </div>
+          <div class="space-y-2">
+            <div class="font-bold text-[var(--foreground)]">突發報導、法規、債市與同業估值資料庫</div>
+            <ul class="space-y-1.5 list-disc pl-4">
+              <li><a class="text-[var(--link)] hover:underline" href="https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1" target="_blank" rel="noopener">Financial Times：Oracle 退還 133 億美元客戶預付款（2026/12/15–16）</a></li>
+              <li><a class="text-[var(--link)] hover:underline" href="https://mlq.ai/news/nvidia-is-reportedly-the-lender-behind-oracles-157b-equipment-loan/" target="_blank" rel="noopener">Semafor / MLQ.ai</a> · <a class="text-[var(--link)] hover:underline" href="https://www.investing.com/news/stock-market-news/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-5088386" target="_blank" rel="noopener">Reuters：Nvidia 157 億融資與 Amazon 一年帳期</a></li>
+              <li><a class="text-[var(--link)] hover:underline" href="https://coldai.org/publications/insights/ai-chip-export-controls-compute-sourcing-and-model-hosting-in-2026/" target="_blank" rel="noopener">BIS 91 FR 74970 法規解析</a> · <a class="text-[var(--link)] hover:underline" href="https://www.bnamericas.com/en/analysis/oracle-removes-contracts-under-us-chip-rule-that-also-covers-brazil" target="_blank" rel="noopener">BNamericas（東南亞／巴西／中企合約）</a></li>
+              <li><a class="text-[var(--link)] hover:underline" href="https://www.tradingkey.com/analysis/stocks/us-stocks/262350002-oracle-cloud-surge-ai-giants-cds-tighten-tradingkey" target="_blank" rel="noopener">TradingKey（12/15 5Y CDS 373.9 bps）</a> · <a class="text-[var(--link)] hover:underline" href="https://www.spglobal.com/ratings/en/regulatory/article/-/view/sourceId/101695609" target="_blank" rel="noopener">S&amp;P BBB- 信評</a></li>
+              <li><a class="text-[var(--link)] hover:underline" href="https://finbold.com/wall-street-analysts-update-oracle-stock-price-targets-after-earnings/" target="_blank" rel="noopener">Finbold 華爾街目標價更新</a> · <a class="text-[var(--link)] hover:underline" href="https://www.morningstar.com/stocks/oracle-earnings-solid-results-supported-by-positive-supply-demand-signals" target="_blank" rel="noopener">Morningstar（191 美元）</a></li>
+              <li><a class="text-[var(--link)] hover:underline" href="https://mlq.ai/news/openai-annualized-revenue-stalls-at-50b-in-november-20-below-internal-q4-target-wsj-reports/" target="_blank" rel="noopener">WSJ/MLQ.ai（OpenAI 500 億停滯）</a> · <a class="text-[var(--link)] hover:underline" href="https://stockanalysis.com/stocks/orcl/statistics/" target="_blank" rel="noopener">StockAnalysis 同業統計</a></li>
+            </ul>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <footer class="pt-4 pb-8 text-center text-xs text-[var(--muted-foreground)] border-t border-[var(--card-border)]">
+      免責聲明：本互動研究報告係基於 2026 年 12 月 16 日前公開之 SEC 申報文件、法說會逐字稿與市場資訊整理分析，僅供投資研究參考，不構成任何證券買賣建議。
+    </footer>
+  </main>
+
+  <script>
+    // ==================== 1. READING PROGRESS & ACTIVE NAV ====================
+    const progressEl = document.getElementById('read-progress');
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement;
+      const pct = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100;
+      progressEl.style.width = Math.min(100, Math.max(0, pct)) + '%';
+    }, { passive: true });
+
+    const navLinks = Array.from(document.querySelectorAll('.nav-pill'));
+    const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id));
+        }
+      });
+    }, { rootMargin: '-25% 0px -65% 0px' });
+    sections.forEach(s => observer.observe(s));
+
+    // ==================== 2. SIX-QUARTER INTERACTIVE CHART ====================
+    const qLabels = ['Q1 FY26', 'Q2 FY26', 'Q3 FY26', 'Q4 FY26', 'Q1 FY27', 'Q2 FY27'];
+    const qData = {
+      rev:     [14.93, 16.06, 17.19, 19.18, 19.35, 22.09],
+      iaas:    [3.35,  4.08,  4.89,  5.79,  7.39,  10.04],
+      fcf:     [-0.36, -9.97, -11.48,-1.87, -5.40, -24.42],
+      coreOcf: [8.14,  2.07,  7.15,  10.03, 11.74, 5.90],
+      prepay:  [0.00,  0.00,  0.00,  4.59,  11.36, 0.50],
+      capex:   [8.50,  12.03, 18.64, 16.49, 28.50, 30.83],
+      depr:    [1.35,  1.70,  2.15,  2.42,  3.16,  4.17],
+      leaseExp:[0.58,  0.63,  0.73,  0.86,  1.10,  1.32],
+      adjEbitda:[8.16, 9.06,  10.26, 11.87, 12.41, 14.82]
+    };
+
+    let currentChart1Mode = 'growth';
+    const chart1Subtitles = {
+      growth: '營收與 OCI 基礎設施指數級加速，對比自由現金流（FCF）單季深陷 -244.2 億美元失血（單位：十億美元）',
+      cashflow: 'Q1 靠 113.6 億預付款短暫撐起 OCF；Q2 預付款驟降至 5.0 億而 CapEx 飆上 308.3 億（單位：十億美元）',
+      ebitda: '調整後 EBITDA（Slide 19 口徑）攀升至 148.2 億，但單季折舊 41.7 億（+144.7%）與租賃費同步急升（單位：十億美元）'
+    };
+
+    function renderChart1(mode) {
+      currentChart1Mode = mode;
+      document.getElementById('chart1-subtitle').textContent = chart1Subtitles[mode];
+      const container = document.getElementById('chart1-container');
+      const legend = document.getElementById('chart1-legend');
+      const tip = document.getElementById('chart1-tooltip');
+
+      const W = 760, H = 290, padL = 52, padR = 24, padT = 20, padB = 34;
+      const plotW = W - padL - padR;
+      const plotH = H - padT - padB;
+      const step = plotW / qLabels.length;
+
+      let yMin = 0, yMax = 35, ticks = [0, 10, 20, 30];
+      if (mode === 'growth') { yMin = -28; yMax = 26; ticks = [-25, -15, -5, 0, 10, 20]; }
+      else if (mode === 'cashflow') { yMin = 0; yMax = 34; ticks = [0, 10, 20, 30]; }
+      else { yMin = 0; yMax = 17; ticks = [0, 5, 10, 15]; }
+
+      const yScale = v => padT + ((yMax - v) / (yMax - yMin)) * plotH;
+      const yZero = yScale(0);
+
+      let gridSvg = '';
+      ticks.forEach(t => {
+        const y = yScale(t);
+        const isZero = t === 0;
+        gridSvg += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="${isZero ? 'var(--foreground)' : 'var(--border)'}" stroke-width="${isZero ? 1.2 : 1}" stroke-dasharray="${isZero ? '' : '3 3'}" opacity="${isZero ? 0.55 : 0.7}" />`;
+        gridSvg += `<text x="${padL - 8}" y="${y + 4}" text-anchor="end" font-size="12" fill="var(--muted-foreground)">${t > 0 ? '+' + t : t}B</text>`;
+      });
+
+      let barsSvg = '';
+      let lineSvg = '';
+      let hoverRects = '';
+
+      if (mode === 'growth') {
+        const bw = 24;
+        qLabels.forEach((lbl, i) => {
+          const cx = padL + step * (i + 0.5);
+          // Total Revenue bar
+          const rY = yScale(qData.rev[i]), rH = Math.max(1, yZero - rY);
+          barsSvg += `<rect x="${cx - bw - 4}" y="${rY}" width="${bw}" height="${rH}" rx="3" fill="var(--chart-1)" opacity="0.88" />`;
+          // IaaS bar
+          const iY = yScale(qData.iaas[i]), iH = Math.max(1, yZero - iY);
+          barsSvg += `<rect x="${cx - 1}" y="${iY}" width="${bw}" height="${iH}" rx="3" fill="var(--success)" opacity="0.9" />`;
+          // FCF negative bar
+          const fY = yScale(qData.fcf[i]), fH = Math.max(2, fY - yZero);
+          barsSvg += `<rect x="${cx + bw + 2}" y="${yZero}" width="${bw}" height="${fH}" rx="3" fill="var(--error)" opacity="0.85" />`;
+          barsSvg += `<text x="${cx}" y="${H - 10}" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">${lbl}</text>`;
+          hoverRects += `<rect data-idx="${i}" class="c1-hit" x="${padL + step * i}" y="${padT}" width="${step}" height="${plotH}" fill="transparent" style="cursor:pointer;" />`;
+        });
+        legend.innerHTML = `
+          <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm inline-block" style="background:var(--chart-1)"></span>總營收（十億美元）</span>
+          <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm inline-block" style="background:var(--success)"></span>OCI 雲端基建（IaaS）</span>
+          <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm inline-block" style="background:var(--error)"></span>自由現金流（FCF）</span>
+        `;
+      } else if (mode === 'cashflow') {
+        const bw = 28;
+        qLabels.forEach((lbl, i) => {
+          const cx = padL + step * (i + 0.5);
+          // Stacked OCF (core + prepay)
+          const coreH = Math.max(1, yZero - yScale(qData.coreOcf[i]));
+          const coreY = yZero - coreH;
+          const preH = Math.max(0, yZero - yScale(qData.prepay[i]));
+          const preY = coreY - preH;
+          barsSvg += `<rect x="${cx - bw - 3}" y="${coreY}" width="${bw}" height="${coreH}" rx="2" fill="var(--chart-1)" />`;
+          if (preH > 0.5) {
+            barsSvg += `<rect x="${cx - bw - 3}" y="${preY}" width="${bw}" height="${preH}" rx="2" fill="var(--warning)" />`;
+          }
+          // CapEx bar
+          const capY = yScale(qData.capex[i]), capH = Math.max(1, yZero - capY);
+          barsSvg += `<rect x="${cx + 3}" y="${capY}" width="${bw}" height="${capH}" rx="2" fill="var(--error)" opacity="0.85" />`;
+          barsSvg += `<text x="${cx}" y="${H - 10}" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">${lbl}</text>`;
+          hoverRects += `<rect data-idx="${i}" class="c1-hit" x="${padL + step * i}" y="${padT}" width="${step}" height="${plotH}" fill="transparent" style="cursor:pointer;" />`;
+        });
+        legend.innerHTML = `
+          <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm inline-block" style="background:var(--chart-1)"></span>剔除預付款後核心 OCF</span>
+          <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm inline-block" style="background:var(--warning)"></span>具融資成分客戶預付款（計入 OCF）</span>
+          <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm inline-block" style="background:var(--error)"></span>現金資本開支（Cash CapEx）</span>
+        `;
+      } else {
+        const bw = 24;
+        const pts = [];
+        qLabels.forEach((lbl, i) => {
+          const cx = padL + step * (i + 0.5);
+          const eY = yScale(qData.adjEbitda[i]), eH = Math.max(1, yZero - eY);
+          barsSvg += `<rect x="${cx - bw - 2}" y="${eY}" width="${bw}" height="${eH}" rx="3" fill="var(--chart-2)" opacity="0.85" />`;
+          const dY = yScale(qData.depr[i]), dH = Math.max(1, yZero - dY);
+          barsSvg += `<rect x="${cx + 2}" y="${dY}" width="${bw}" height="${dH}" rx="3" fill="var(--error)" opacity="0.85" />`;
+          const lY = yScale(qData.leaseExp[i]);
+          pts.push([cx, lY]);
+          barsSvg += `<text x="${cx}" y="${H - 10}" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">${lbl}</text>`;
+          hoverRects += `<rect data-idx="${i}" class="c1-hit" x="${padL + step * i}" y="${padT}" width="${step}" height="${plotH}" fill="transparent" style="cursor:pointer;" />`;
+        });
+        const dPath = pts.map((p, idx) => (idx === 0 ? 'M' : 'L') + p[0] + ' ' + p[1]).join(' ');
+        lineSvg += `<path d="${dPath}" fill="none" stroke="var(--warning)" stroke-width="2.5" />`;
+        pts.forEach(p => {
+          lineSvg += `<circle cx="${p[0]}" cy="${p[1]}" r="4" fill="var(--card)" stroke="var(--warning)" stroke-width="2.5" />`;
+        });
+        legend.innerHTML = `
+          <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm inline-block" style="background:var(--chart-2)"></span>調整後 EBITDA（Slide 19 口徑）</span>
+          <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm inline-block" style="background:var(--error)"></span>折舊費用（Depreciation）</span>
+          <span class="flex items-center gap-1.5"><span class="w-3 h-1 inline-block rounded" style="background:var(--warning)"></span>營業租賃費用（折線）</span>
+        `;
+      }
+
+      container.innerHTML = `<svg viewBox="0 0 ${W} ${H}" class="w-full h-auto">${gridSvg}${barsSvg}${lineSvg}${hoverRects}</svg>`;
+
+      function showC1Tip(el, clientX, clientY) {
+          const i = Number(el.dataset.idx);
+          const rect = container.parentElement.getBoundingClientRect();
+          let html = `<div class="font-bold mb-1 border-b border-[var(--card-border)] pb-1">${qLabels[i]}</div>`;
+          if (mode === 'growth') {
+            html += `<div class="flex justify-between gap-3"><span>總營收</span><strong class="tabular-nums">${(qData.rev[i]*10).toFixed(1)} 億美元</strong></div>`;
+            html += `<div class="flex justify-between gap-3"><span style="color:var(--success)">OCI / IaaS</span><strong class="tabular-nums">${(qData.iaas[i]*10).toFixed(1)} 億美元</strong></div>`;
+            html += `<div class="flex justify-between gap-3"><span style="color:var(--error)">自由現金流</span><strong class="tabular-nums">${(qData.fcf[i]*10).toFixed(1)} 億美元</strong></div>`;
+          } else if (mode === 'cashflow') {
+            const totOcf = qData.coreOcf[i] + qData.prepay[i];
+            html += `<div class="flex justify-between gap-3"><span>GAAP OCF 總計</span><strong class="tabular-nums">${(totOcf*10).toFixed(1)} 億美元</strong></div>`;
+            html += `<div class="flex justify-between gap-3"><span>• 核心 OCF</span><span class="tabular-nums">${(qData.coreOcf[i]*10).toFixed(1)} 億</span></div>`;
+            html += `<div class="flex justify-between gap-3"><span style="color:var(--warning)">• 客戶預付款</span><span class="tabular-nums">${(qData.prepay[i]*10).toFixed(1)} 億</span></div>`;
+            html += `<div class="flex justify-between gap-3"><span style="color:var(--error)">現金 CapEx</span><strong class="tabular-nums">${(qData.capex[i]*10).toFixed(1)} 億美元</strong></div>`;
+          } else {
+            html += `<div class="flex justify-between gap-3"><span>調整後 EBITDA</span><strong class="tabular-nums">${(qData.adjEbitda[i]*10).toFixed(1)} 億美元</strong></div>`;
+            html += `<div class="flex justify-between gap-3"><span style="color:var(--error)">折舊費用</span><strong class="tabular-nums">${(qData.depr[i]*10).toFixed(1)} 億美元</strong></div>`;
+            html += `<div class="flex justify-between gap-3"><span style="color:var(--warning)">營業租賃費</span><strong class="tabular-nums">${(qData.leaseExp[i]*10).toFixed(1)} 億美元</strong></div>`;
+          }
+          tip.innerHTML = html;
+          tip.style.opacity = '1';
+          const left = Math.min(rect.width - 195, Math.max(8, clientX - rect.left + 12));
+          const top = Math.max(8, clientY - rect.top - 12);
+          tip.style.left = left + 'px';
+          tip.style.top = top + 'px';
+      }
+      container.querySelectorAll('.c1-hit').forEach(el => {
+        el.addEventListener('mousemove', e => showC1Tip(el, e.clientX, e.clientY));
+        el.addEventListener('click', e => showC1Tip(el, e.clientX, e.clientY));
+        el.addEventListener('mouseleave', () => { tip.style.opacity = '0'; });
+      });
+    }
+
+    document.querySelectorAll('[data-chart1-mode]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-chart1-mode]').forEach(b => {
+          b.classList.remove('active');
+          b.classList.add('text-[var(--muted-foreground)]');
+        });
+        btn.classList.add('active');
+        btn.classList.remove('text-[var(--muted-foreground)]');
+        renderChart1(btn.dataset.chart1Mode);
+      });
+    });
+
+    // ==================== 3. RPO MATURITY STACKED BAR CHART ====================
+    const rpoRows = [
+      { q: 'Q1 FY26', tot: 4553, ntm: 455, m13: 1138, m37: 1548, m60: 1411, pct: ['10%','25%','34%','31%'] },
+      { q: 'Q2 FY26', tot: 5233, ntm: 523, m13: 1570, m37: 1832, m60: 1308, pct: ['10%','30%','35%','25%'] },
+      { q: 'Q3 FY26', tot: 5526, ntm: 663, m13: 1713, m37: 1934, m60: 1216, pct: ['12%','31%','35%','22%'] },
+      { q: 'Q4 FY26', tot: 6380, ntm: 766, m13: 2169, m37: 2169, m60: 1276, pct: ['12%','34%','34%','20%'] },
+      { q: 'Q1 FY27', tot: 6640, ntm: 863, m13: 2457, m37: 2258, m60: 1062, pct: ['13%','37%','34%','16%'] },
+      { q: 'Q2 FY27', tot: 6380, ntm: 957, m13: 2488, m37: 2105, m60: 829,  pct: ['15%','39%','33%','13%'] }
+    ];
+
+    function renderRpoChart() {
+      const container = document.getElementById('rpo-chart');
+      const tip = document.getElementById('rpo-tooltip');
+      const W = 760, H = 265, padL = 56, padR = 20, padT = 26, padB = 34;
+      const plotW = W - padL - padR, plotH = H - padT - padB;
+      const step = plotW / rpoRows.length;
+      const maxVal = 7200;
+      const yScale = v => padT + ((maxVal - v) / maxVal) * plotH;
+      const y0 = yScale(0);
+
+      let svg = '';
+      [0, 2000, 4000, 6000].forEach(t => {
+        const y = yScale(t);
+        svg += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="var(--border)" stroke-dasharray="3 3" opacity="0.7" />`;
+        svg += `<text x="${padL - 8}" y="${y + 4}" text-anchor="end" font-size="12" fill="var(--muted-foreground)">${t}億</text>`;
+      });
+
+      const bw = 54;
+      rpoRows.forEach((r, i) => {
+        const cx = padL + step * (i + 0.5);
+        const x = cx - bw / 2;
+        const segs = [
+          { v: r.ntm, c: 'var(--success)' },
+          { v: r.m13, c: 'var(--chart-1)' },
+          { v: r.m37, c: 'var(--chart-3)' },
+          { v: r.m60, c: 'var(--muted-foreground)', op: 0.35 }
+        ];
+        let acc = 0;
+        segs.forEach(s => {
+          const yTop = yScale(acc + s.v);
+          const yBot = yScale(acc);
+          svg += `<rect x="${x}" y="${yTop}" width="${bw}" height="${Math.max(1, yBot - yTop)}" fill="${s.c}" opacity="${s.op || 0.9}" />`;
+          acc += s.v;
+        });
+        svg += `<text x="${cx}" y="${yScale(r.tot) - 7}" text-anchor="middle" font-size="12" font-weight="700" fill="var(--foreground)">${r.tot}</text>`;
+        svg += `<text x="${cx}" y="${H - 10}" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">${r.q}</text>`;
+        svg += `<rect data-ridx="${i}" class="rpo-hit" x="${padL + step * i}" y="${padT}" width="${step}" height="${plotH}" fill="transparent" style="cursor:pointer;" />`;
+      });
+
+      container.innerHTML = `<svg viewBox="0 0 ${W} ${H}" class="w-full h-auto">${svg}</svg>
+        <div class="flex flex-wrap items-center gap-4 text-xs text-[var(--muted-foreground)] pt-2">
+          <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm inline-block" style="background:var(--success)"></span>未來 12 個月（NTM RPO：15%）</span>
+          <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm inline-block" style="background:var(--chart-1)"></span>第 13–36 個月（39%）</span>
+          <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm inline-block" style="background:var(--chart-3)"></span>第 37–60 個月（33%）</span>
+          <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm inline-block opacity-35" style="background:var(--muted-foreground)"></span>&gt;60 個月長尾（13%）</span>
+        </div>`;
+
+      function showRpoTip(el, clientX, clientY) {
+          const r = rpoRows[Number(el.dataset.ridx)];
+          const rect = container.parentElement.getBoundingClientRect();
+          tip.innerHTML = `
+            <div class="font-bold mb-1 border-b border-[var(--card-border)] pb-1">${r.q} 總 RPO：${r.tot} 億美元</div>
+            <div class="flex justify-between gap-3"><span style="color:var(--success)">0–12 月（NTM）</span><strong class="tabular-nums">${r.ntm} 億 (${r.pct[0]})</strong></div>
+            <div class="flex justify-between gap-3"><span>13–36 月</span><strong class="tabular-nums">${r.m13} 億 (${r.pct[1]})</strong></div>
+            <div class="flex justify-between gap-3"><span>37–60 月</span><strong class="tabular-nums">${r.m37} 億 (${r.pct[2]})</strong></div>
+            <div class="flex justify-between gap-3"><span>&gt;60 月長尾</span><strong class="tabular-nums">${r.m60} 億 (${r.pct[3]})</strong></div>
+          `;
+          tip.style.opacity = '1';
+          tip.style.left = Math.min(rect.width - 210, Math.max(8, clientX - rect.left + 12)) + 'px';
+          tip.style.top = Math.max(8, clientY - rect.top - 12) + 'px';
+      }
+      container.querySelectorAll('.rpo-hit').forEach(el => {
+        el.addEventListener('mousemove', e => showRpoTip(el, e.clientX, e.clientY));
+        el.addEventListener('click', e => showRpoTip(el, e.clientX, e.clientY));
+        el.addEventListener('mouseleave', () => { tip.style.opacity = '0'; });
+      });
+    }
+
+    // ==================== 4. INTERACTIVE FUNDING SVG INSPECTOR ====================
+    const nodeDetails = {
+      need: {
+        title: '剩餘 ~6 GW 建置總資本需求：約 2,200 億美元（Q2 FY27–Q4 FY28）',
+        body: '管理層於簡報 Slide 17 宣稱已「全額籌足資金（fully funded through FY30）」，規劃透過 1,100 億前期現金遞延（50%）、Q2 已完成的 200 億公開股債募資（9.1%），以及剩餘約 <strong>900 億美元內部 OCF 自籌（40.9%）</strong> 支撐建置。但 900 億內部自籌須在扣除年化 66 億股息與 70–80 億利息之後填補，對照 FY26 核心 OCF 僅 274 億，容錯率極低。'
+      },
+      byoh: {
+        title: '支柱一：客戶自備硬體（BYOH）約 450 億美元（佔 20.5%）',
+        body: '硬體所有權歸客戶所有，徹底避開 Oracle 的 GAAP CapEx 與債務入表；但據 Bernstein 揭露 10 月投資人日數據，BYOH 模式 <strong>每 GW 營收較自建模式低約 30%</strong>，意味著 Oracle 在近五分之一建置量正轉向低資本、低單價的輕資產託管商。'
+      },
+      prepay: {
+        title: '支柱二：客戶預付款約 400 億美元（佔 18.2%）——正遭 133 億退款直接打穿',
+        body: '客戶預付款計入營業現金流（OCF），直接美化 GAAP FCF。但 Q2 融資型預付款由 Q1 的 113.63 億斷崖縮水至僅 5.04 億，且 Form 10-Q 揭露 <strong>133 億美元轉列退款負債</strong>（佔本支柱 33.25%），退款時將直接反向扣減 OCF。'
+      },
+      vendor: {
+        title: '支柱三：供應商融資約 250 億美元（佔 11.4%）——實質為計息擔保債務',
+        body: '計入融資現金流（CFF），雖減少 Net CapEx Outlay，但會新增資產負債表計息債務（已納入 Slide 19 淨債定義）且須於 5 年內分期償還本息。Semafor 證實其中 157 億美元（62.8%）由 Nvidia 提供。'
+      },
+      raise: {
+        title: 'Q2 完成最後 200 億美元公開股債募資（累計 FY26–1H FY27 毛募資 880 億）',
+        body: '11 月以 <strong>116.00 美元</strong>增發 8,620 萬股（1H 累計稀釋 <strong>+9.0%</strong> 至 31.394 億股），並發行 <strong>100 億 5 檔優先票據（加權平均票息 7.77%、實質利率 7.87%、加權年期約 8.6 年）</strong>，較 2026 年 2 月同期限票息暴漲 +210 至 +250 bps。'
+      },
+      refund: {
+        title: '10-Q 炸彈一：BIS 11/19 新規引爆 133 億美元可退還預付款負債（Note 1 & Note 6）',
+        body: '佔 Q4 FY26–Q2 FY27 累計收款（164.59 億）之 <strong>80.8%</strong>、佔帳面無限制現金（347.4 億）之 38.3%（65 億流動＋68 億非流動）。直接導致總遞延收入單季暴減 -164.73 億、<strong>淨營運資金轉負（-20.50 億美元）</strong>。BIS 91 FR 74970 90 天許可死線落於 <strong>2027 年 2 月 17 日</strong>。'
+      },
+      nvidia: {
+        title: '10-Q 炸彈二：Nvidia 157 億美元 5.50% 擔保延遲提款貸款（Note 4 ＋ Semafor/路透）',
+        body: '可於 2029/3/29 前分批動用（11/30 動用餘額 0），5 年 20 期等額本息攤還、<strong>償還後不可循環</strong>。利率較 11 月 5 年無擔保票據（7.45%）省約 200 bps、較次級市場殖利率（8.47%）省逾 300 bps，但代價是提供 <strong>GPU 設備與收益之第一順位留置權</strong>，次順位化既有 1,250 億+ 無擔保債權人。'
+      },
+      leverage: {
+        title: '真實槓桿冰山：5,130.5 億美元表內外承諾與 BBB- 墮落天使防線',
+        body: '表內有息債 1,348.5 億（Note 2 公允價值僅 1,055 億／<strong>78.2 美分</strong>）＋表內租賃 530.03 億＝<strong>1,878.5 億</strong>（Slide 19 淨債 1,531.2 億）；表外尚有 <strong>2,630 億未啟用資料中心租賃</strong>（15–19 年，Q3 FY27–FY29 陸續入表）與 <strong>622 億無條件採購義務</strong>（半年增 5 倍）。5Y CDS 373.9 bps 反映約 1,200 億投資級債券的降評懸崖。'
+      }
+    };
+
+    function selectNode(key) {
+      document.querySelectorAll('.svg-node').forEach(n => n.classList.toggle('selected', n.dataset.node === key));
+      const d = nodeDetails[key];
+      document.getElementById('node-detail').innerHTML = `<div class="font-bold text-[var(--foreground)] mb-1">${d.title}</div><p class="text-[var(--muted-foreground)] leading-relaxed">${d.body}</p>`;
+    }
+    document.querySelectorAll('.svg-node').forEach(n => n.addEventListener('click', () => selectNode(n.dataset.node)));
+
+    // ==================== 5. FOUR FORENSIC 10-Q TABS ====================
+    const forensicPanels = {
+      refund: `
+        <div class="space-y-3 text-xs sm:text-sm">
+          <div class="p-3.5 rounded-lg border tint-error">
+            <strong>Form 10-Q Note 1（p.7）原文核心：</strong>因 2026 年 11 月美國監管規定，截至 2026/11/30 已將 <strong>65 億美元（流動負債）</strong>及 <strong>68 億美元（非流動負債）</strong>、合計 <strong>133 億美元</strong>已收客戶預付款重分類為退款負債。
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div class="p-3 rounded-lg tint-muted"><div class="text-xs text-[var(--muted-foreground)]">佔累計融資型預付款（164.6 億）</div><div class="text-lg font-bold text-[var(--error)] tabular-nums">80.8%</div></div>
+            <div class="p-3 rounded-lg tint-muted"><div class="text-xs text-[var(--muted-foreground)]">Q2 總遞延收入單季蒸發</div><div class="text-lg font-bold text-[var(--error)] tabular-nums">-164.73 億美元</div><div class="text-xs text-[var(--muted-foreground)]">非流動遞延暴跌 -76.2%</div></div>
+            <div class="p-3 rounded-lg tint-muted"><div class="text-xs text-[var(--muted-foreground)]">淨營運資金由正轉負</div><div class="text-lg font-bold text-[var(--error)] tabular-nums">-20.50 億美元</div><div class="text-xs text-[var(--muted-foreground)]">2026/5 底為 +48.03 億；受限現金增至 25.7 億</div></div>
+          </div>
+          <p class="text-[var(--muted-foreground)]">
+            <strong>法源脈絡（BIS 91 FR 74970，2026/11/19）：</strong>將新加坡、馬來西亞、印尼、泰國、巴西全面納入 AI 晶片遠端存取許可管制，並增設 §744.24（對中澳／D:5 實體提供 &gt;1,200 萬 TPP 算力採推定拒絕審查），90 天寬限期於 <strong>2027 年 2 月 17 日</strong>截止。繼 11/4 放棄騰訊 70 億合約後，字節跳動與阿里巴巴之海外合約亦高度曝險。
+          </p>
+        </div>`,
+      nvidia: `
+        <div class="space-y-3 text-xs sm:text-sm">
+          <p class="text-[var(--muted-foreground)]">Form 10-Q Note 4（p.10–11）揭露與未具名供應商簽訂之最高 <strong>157 億美元</strong>延遲提款定期貸款（DDTL）；12/15 Semafor 與路透證實貸方即為 <strong>Nvidia</strong>（同期亦破例給予 Amazon 近 1 年帳期，遠超慣常 90 天）。</p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+            <div class="p-3.5 rounded-lg border border-[var(--border)] space-y-1.5">
+              <div class="font-bold">精確合約條款（Note 4）</div>
+              <ul class="list-disc pl-4 space-y-1 text-xs text-[var(--muted-foreground)]">
+                <li><strong>額度與動用：</strong>最高 157 億，可分批提款至 <strong>2029/3/29</strong>；11/30 動用餘額為 <strong>0</strong>；償還後<strong>不可循環</strong>。</li>
+                <li><strong>利率與攤還：</strong><strong>5.50% 固定利率</strong>；每筆提款期限 <strong>5 年</strong>，分 <strong>20 期等額本息</strong>攤還，可無罰金提前還款。</li>
+                <li><strong>擔保品：</strong>僅限購買核准資料中心指定設備，並設定<strong>融資設備、改良及一切收益之第一順位留置權</strong>。</li>
+              </ul>
+            </div>
+            <div class="p-3.5 rounded-lg border tint-warning space-y-1.5">
+              <div class="font-bold text-[var(--warning)]">四大結構性隱憂與循環融資鏡鑑</div>
+              <ul class="list-disc pl-4 space-y-1 text-xs text-[var(--foreground)]">
+                <li><strong>次順位化無擔保債：</strong>最新 GPU 機櫃優先質押予 Nvidia，稀釋逾 1,250 億無擔保債權人清償順位。</li>
+                <li><strong>IMF 1.4 兆圓環融資警訊：</strong>Nvidia 憑 74.9% 毛利先行落袋，Oracle 卻承擔剛性 5 年還本與 15–19 年租約。</li>
+                <li><strong>GPU 殘值錯配：</strong>AI 推論 Token 價格累跌 ~95%，晶片年年迭代，5 年期內舊卡清算殘值風險高。</li>
+                <li><strong>貸方自身雜音：</strong>Nvidia 11–12 月深陷內控缺失、現金轉換率降至 70% 與監管調查，12/15 跌 -3.56% 創年低。</li>
+              </ul>
+            </div>
+          </div>
+        </div>`,
+      bondfv: `
+        <div class="space-y-4 text-xs sm:text-sm">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div class="p-3 rounded-lg border tint-error">
+              <div class="text-xs text-[var(--muted-foreground)]">Note 2 債務估計公允價值（11/30）</div>
+              <div class="text-lg font-bold text-[var(--error)] tabular-nums">1,055 億（78.2 美分）</div>
+              <div class="text-xs text-[var(--muted-foreground)]">帳面 1,349 億｜總折價由上季 193 億擴大至 <strong>294 億（-21.8%）</strong></div>
+            </div>
+            <div class="p-3 rounded-lg border border-[var(--border)]">
+              <div class="text-xs text-[var(--muted-foreground)]">半年間債價階梯式惡化</div>
+              <div class="text-lg font-bold tabular-nums">89.3¢ → 84.6¢ → 78.2¢</div>
+              <div class="text-xs text-[var(--muted-foreground)]">2026/5 → 2026/8 → 2026/11；Q2 存量債權人單季蒸發 ~100 億</div>
+            </div>
+            <div class="p-3 rounded-lg border tint-warning">
+              <div class="text-xs text-[var(--muted-foreground)]">11 月 100 億新債加權票息</div>
+              <div class="text-lg font-bold text-[var(--warning)] tabular-nums">7.77%（實質 7.87%）</div>
+              <div class="text-xs text-[var(--muted-foreground)]">加權年期約 8.6 年｜較 2 月同期限暴漲 +210 至 +250 bps</div>
+            </div>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="report-table w-full tabular-nums">
+              <thead>
+                <tr><th>11 月新發優先票據（10-Q Note 4）</th><th class="text-right">面額（百萬）</th><th class="text-right">票息／實質利率</th><th class="text-right">到期日（年期）</th><th class="text-right">較 2 月發債利差惡化</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>7.00% Senior Notes</td><td class="text-right">2,000</td><td class="text-right">7.00% / 7.21%</td><td class="text-right">2029/11（3Y）</td><td class="text-right">—</td></tr>
+                <tr><td>7.45% Senior Notes（對照 Nvidia 5.50% DDTL）</td><td class="text-right">1,750</td><td class="text-right font-semibold">7.45% / 7.56%</td><td class="text-right">2031/11（5Y）</td><td class="text-right text-[var(--error)] font-semibold">+250 bps（vs 4.95%）</td></tr>
+                <tr><td>7.85% Senior Notes</td><td class="text-right">2,250</td><td class="text-right">7.85% / 7.93%</td><td class="text-right">2033/11（7Y）</td><td class="text-right">—</td></tr>
+                <tr><td>8.00% Senior Notes</td><td class="text-right">2,500</td><td class="text-right">8.00% / 8.07%</td><td class="text-right">2037/02（10Y）</td><td class="text-right text-[var(--error)] font-semibold">+230 bps（vs 5.70%）</td></tr>
+                <tr><td>8.65% Senior Notes</td><td class="text-right">1,500</td><td class="text-right text-[var(--error)] font-semibold">8.65% / 8.71%</td><td class="text-right">2046/11（20Y）</td><td class="text-right text-[var(--error)] font-semibold">+210 bps（vs 6.55%）</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>`,
+      leases: `
+        <div class="space-y-3 text-xs sm:text-sm">
+          <div class="space-y-2.5">
+            <div>
+              <div class="flex justify-between text-xs mb-1"><span>表內有息債務（帳面）</span><strong class="tabular-nums">1,348.5 億美元（26.3%）</strong></div>
+              <div class="w-full h-3 rounded bg-[var(--border)] overflow-hidden"><div class="h-full" style="width:26.3%; background:var(--chart-1)"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs mb-1"><span>表內租賃負債（營業 424.88 億＋融資 105.15 億＝530.03 億；未折現 766.6 億）</span><strong class="tabular-nums">530.0 億美元（10.3%）</strong></div>
+              <div class="w-full h-3 rounded bg-[var(--border)] overflow-hidden"><div class="h-full" style="width:10.3%; background:var(--chart-2)"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs mb-1"><span class="text-[var(--error)] font-semibold">表外未啟用資料中心租賃承諾（15–19 年，Q3 FY27–FY29 陸續入表）</span><strong class="tabular-nums text-[var(--error)]">2,630.0 億美元（51.3%）</strong></div>
+              <div class="w-full h-3 rounded bg-[var(--border)] overflow-hidden"><div class="h-full" style="width:51.3%; background:var(--error)"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs mb-1"><span class="text-[var(--warning)] font-semibold">表外無條件採購義務（半年激增近 5 倍，自 133.1 億飆至 622.0 億）</span><strong class="tabular-nums text-[var(--warning)]">622.0 億美元（12.1%）</strong></div>
+              <div class="w-full h-3 rounded bg-[var(--border)] overflow-hidden"><div class="h-full" style="width:12.1%; background:var(--warning)"></div></div>
+            </div>
+          </div>
+          <div class="p-3.5 rounded-lg tint-muted border border-[var(--card-border)] text-xs space-y-1">
+            <div><strong>廣義表內外總承諾（表內折現＋表外未折現合計）：5,130.5 億美元</strong>（相當於總市值 151%、TTM 營收 6.6 倍）。</div>
+            <div><strong>流動性緩衝與契約：</strong>無限制現金與有價證券 347.4 億＋100 億未動用無擔保循環信貸（唯一契約 EBITDA／淨利息 ≥3.0x，目前 &gt;8.1x 安全）＋100 億商業本票額度；25 億非上市投資主體為 TikTok USDS 合資 15% 股權。</div>
+          </div>
+        </div>`
+    };
+
+    function renderForensicTab(key) {
+      document.getElementById('forensic-content').innerHTML = forensicPanels[key];
+    }
+    document.querySelectorAll('[data-forensic-tab]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-forensic-tab]').forEach(b => {
+          b.classList.remove('active');
+          b.classList.add('text-[var(--muted-foreground)]');
+        });
+        btn.classList.add('active');
+        btn.classList.remove('text-[var(--muted-foreground)]');
+        renderForensicTab(btn.dataset.forensicTab);
+      });
+    });
+
+    // ==================== 6. CALL AUDIT VS OPERATIONAL STRENGTHS ====================
+    const callViews = {
+      audit: `
+        <div class="overflow-x-auto">
+          <table class="report-table w-full">
+            <thead>
+              <tr><th>爭議焦點</th><th>12/14 電話會高層原話／做法</th><th>12/15 Form 10-Q 真實揭露</th><th>鑑識判定</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="font-semibold">1. 133 億退款與 90 天審查</td>
+                <td>Maxson 答美銀稱隔日 10-Q「<em>沒別的事（nothing else there）</em>」，並稱預期不再有重大 RPO 調整。</td>
+                <td>Note 1 揭露 <strong>133 億</strong>退款負債（佔累計收款 80.8%）、淨營運資金轉負 -20.5 億；MD&amp;A p.38 稱 <strong>90 天審查仍在進行</strong>。</td>
+                <td><span class="inline-block px-2 py-0.5 rounded text-xs font-bold tint-error border text-[var(--error)]">嚴重失信／重大遺漏</span></td>
+              </tr>
+              <tr>
+                <td class="font-semibold">2. 2,630 億表外租約</td>
+                <td>Maxson 稱「<em>沒有簽署任何租賃合約…以達成此橋樑所示之資金效益</em>」。</td>
+                <td>Note 7 顯示表內租賃 530.0 億、表外未啟用資料中心租賃高達 <strong>2,630 億</strong>（15–19 年）與 622 億採購義務。</td>
+                <td><span class="inline-block px-2 py-0.5 rounded text-xs font-bold tint-warning border text-[var(--warning)]">精巧律師話術</span></td>
+              </tr>
+              <tr>
+                <td class="font-semibold">3. 毛利率崩跌與折舊</td>
+                <td>全場 47 分鐘<strong>零次提及「毛利率」</strong>，全力錨定 42% Non-GAAP 營益率（僅預警 Q3/Q4 略降）。</td>
+                <td>GAAP 毛利率年減 <strong>-782 bps</strong>（66.5%→58.7%）、折舊 +144.7% 至 41.7 億；42% 營益率全靠砍費用與 28 億重組。</td>
+                <td><span class="inline-block px-2 py-0.5 rounded text-xs font-bold tint-warning border text-[var(--warning)]">刻意轉移焦點</span></td>
+              </tr>
+              <tr>
+                <td class="font-semibold">4. OpenAI／撤單／Nvidia</td>
+                <td>拒報撤單金額、拒提「中國」、拒揭 OpenAI 佔比；稱 157 億 DDTL 不談細節且隱去供應商名稱。</td>
+                <td>算式反推移除 <strong>~460–540 億</strong>；Semafor 證實放貸方為 <strong>Nvidia</strong>；外部追蹤 OpenAI 佔 RPO ~47% 且營收停滯 500 億。</td>
+                <td><span class="inline-block px-2 py-0.5 rounded text-xs font-bold tint-error border text-[var(--error)]">高度防禦／透明度不足</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>`,
+      strengths: `
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+          <div class="p-4 rounded-lg border border-[var(--border)] bg-[var(--content)] space-y-1.5">
+            <div class="font-bold text-[var(--success)]">1. 交付速度領跑業界，且擺脫單點依賴</div>
+            <p class="text-[var(--muted-foreground)]">跨 7 國完成 <strong>77 項專案</strong>（1H 交付量超 FY26 全年）；Abilene（45.5 萬顆 GB200 / 832 MW）全數竣工；<strong>70% 產能來自非超大園區</strong>（12 座 100–500 MW 站點）；供電至創收壓縮至 <strong>&lt;35 天</strong>，GPU 提前 ≥6 週交付。Shackelford 將於 2027/1 交付首批 Vera Rubin（僅坦承新墨西哥案較棘手）。</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--border)] bg-[var(--content)] space-y-1.5">
+            <div class="font-bold text-[var(--success)]">2. 微軟舊叢集「6.5 小時＋12% 溢價轉售」</div>
+            <p class="text-[var(--muted-foreground)]">Magouyrk 實例：微軟 3 年前為 Bing 簽下的最大 GPU 叢集決定不續約，Oracle 在歸還前即以 <strong>+12% 溢價</strong>轉租新客，歸還後 <strong>6.5 小時</strong>內清空重配並交付運作；全機隊 GPU 稼動率維持 <strong>98%</strong>。</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--border)] bg-[var(--content)] space-y-1.5">
+            <div class="font-bold text-[var(--success)]">3. 多晶片與超大規模巨頭雙向結盟</div>
+            <p class="text-[var(--muted-foreground)]">單季新簽 <strong>420 億</strong> OCI 合約（逾 3,600 家客戶）：<strong>Google</strong> 將於 2027 年在 OCI 大規模部署 <strong>TPU 叢集</strong>對外租賃，同時反向租用 OCI GPU；已向 <strong>Meta</strong> 交付逾 <strong>10 萬顆 GPU</strong> 訓練 Muse 模型；另引進 AMD／Broadcom／Cerebras。</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--border)] bg-[var(--content)] space-y-1.5">
+            <div class="font-bold text-[var(--success)]">4. 非 GPU 算力、多雲資料庫與 AI 應用防禦</div>
+            <p class="text-[var(--muted-foreground)]">非 GPU 核心運算／儲存 <strong>+63% YoY</strong>；<strong>多雲資料庫 +208% YoY</strong>；Fusion AI Token 破 <strong>1 兆次（+41% QoQ）</strong>；Universal Credits 打通全產品線；產業 SaaS 已有 25% 轉用量／成果抽成（+25% YoY），對沖按人頭授權萎縮。</p>
+          </div>
+        </div>`
+    };
+
+    function renderCallView(mode) {
+      document.getElementById('call-view-container').innerHTML = callViews[mode];
+    }
+    document.querySelectorAll('[data-call-view]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-call-view]').forEach(b => {
+          b.classList.remove('active');
+          b.classList.add('text-[var(--muted-foreground)]');
+        });
+        btn.classList.add('active');
+        btn.classList.remove('text-[var(--muted-foreground)]');
+        renderCallView(btn.dataset.callView);
+      });
+    });
+
+    // 7 Analyst Q&A
+    const qaItems = [
+      { id: 'Q1', firm: 'Guggenheim', analyst: 'John DiFucci', topic: '2H CapEx 驟降與 FY27 營收未上調，是否暗藏需求放緩？', reply: 'Magouyrk：純屬物理交付極限（「真希望把 FY28 拉進 FY27，只是做不到」），強調當前需求「創歷史新高」。Maxson：刻意強調財測數字後的「加號（plus）」。', verdict: '交付節奏解釋具說服力，但拒調全年下限且無 FY28 量化指引，留有保守空間。', badge: '中性偏正' },
+      { id: 'Q2', firm: 'Wells Fargo', analyst: 'Michael Turrin', topic: '本季有多少靠 Abilene？對 OpenAI 財務續航力有多大信心？', reply: 'Maxson：70% 產能來自 500 MW 以下站點；強調合約列於「經審計 RPO」。三位高層齊讚 OpenAI 6.3 與 Skydive，但兩度主動補充「隨時可將算力轉租其他客戶」。', verdict: '高度防禦性：零量化揭露 OpenAI 佔比與信用保護，反覆提轉租備案反側面坐實擔憂。', badge: '防禦迴避' },
+      { id: 'Q3', firm: 'Deutsche Bank', analyst: 'Brad Zelnick', topic: '新墨西哥與威斯康辛許可延誤瓶頸？財測預留多少量化容錯？', reply: 'Magouyrk 罕見坦承新墨西哥案「較棘手（trickier）」。Maxson 首度揭露大型合約「沒有延遲交貨罰則（no penalties for late delivery）」，但拒報量化容錯。', verdict: '「無延遲罰金」屬高價值增量資訊，惟迴避量化延誤敏感度。', badge: '增量利多' },
+      { id: 'Q4', firm: 'Evercore ISI', analyst: 'Kirk Materne', topic: 'RPO 調整是否等同合約取消？對下游營收有何影響？', reply: 'Maxson 承認「取消或移除（canceled or removed）」，稱季內已以同等或更佳價格重簽多數（含相同機房），12 月初補齊全額差額。', verdict: '避重就輕：未說明新約啟動時點是否推遲、付款條件是否變差，更隻字未提 133 億退款。', badge: '避重就輕' },
+      { id: 'Q5', firm: 'Bank of America', analyst: 'Tal Liani', topic: '連環追擊 RPO 季減 260 億拆解，直指「中國關聯合約」', reply: 'Maxson 僅列 +420 億新簽、-220 億認列與 BIS 移除，刻意迴避「中國」字眼與精確金額，稱：「明天 10-Q 可以看文字說明，nothing else there。」', verdict: '全場最大誠信硬傷：24 小時後 10-Q 爆出 133 億預付款退款負債，直接打臉此安撫說詞。', badge: '重大紅旗' },
+      { id: 'Q6', firm: 'Bernstein', analyst: 'Mark Moerdler', topic: 'BYOH 每 GW 營收低 30%，佔遞延 450 億為何 FY30 目標不變？', reply: 'Maxson 簡短強勢封口：450/400/250 億拆解僅應債市要求補細節，原中期財測早已內含（「nothing new to look at here」）。', verdict: '邏輯帳面自洽，卻證實約五分之一建置轉向低資本、低單價託管模式。', badge: '邏輯自洽' },
+      { id: 'Q7', firm: 'Barclays', analyst: 'Raimo Lenschow', topic: 'Google、Meta 自己狂砸 CapEx，為何仍向 Oracle 租算力？', reply: 'Magouyrk 提出「高峰緩衝＋執行互補論」——巨頭不應按峰值過度自建，且自建難免排程缺口，外租彈性產能符合理性。', verdict: '貼合當前缺卡實務，但反面暴露「溢出緩衝」合約的週期性續約風險。', badge: '週期隱憂' }
+    ];
+
+    const qaList = document.getElementById('qa-list');
+    qaItems.forEach((item, idx) => {
+      const tone = item.badge === '重大紅旗' || item.badge === '防禦迴避' ? 'tint-error text-[var(--error)]'
+                 : item.badge === '增量利多' || item.badge === '中性偏正' ? 'tint-success text-[var(--success)]'
+                 : 'tint-warning text-[var(--warning)]';
+      const det = document.createElement('details');
+      det.className = 'qa-det group';
+      if (idx === 4) det.open = true; // default open BofA bombshell
+      det.innerHTML = `
+        <summary class="px-5 py-3.5 cursor-pointer flex flex-wrap items-center justify-between gap-2 hover:bg-[var(--content)] select-none">
+          <div class="flex flex-wrap items-center gap-2 min-w-0">
+            <span class="font-mono text-xs font-bold text-[var(--primary)]">${item.id}</span>
+            <span class="text-xs sm:text-sm font-semibold">${item.firm}（${item.analyst}）</span>
+            <span class="text-xs text-[var(--muted-foreground)]">— ${item.topic}</span>
+          </div>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded border shrink-0 ${tone}">${item.badge}</span>
+        </summary>
+        <div class="px-5 pb-4 pt-2 bg-[var(--content)] text-xs sm:text-sm space-y-2 border-t border-[var(--card-border)]">
+          <div><strong>高層回應：</strong><span class="text-[var(--muted-foreground)]">${item.reply}</span></div>
+          <div><strong>鑑識評語：</strong><span>${item.verdict}</span></div>
+        </div>
+      `;
+      qaList.appendChild(det);
+    });
+
+    let allQaOpen = false;
+    document.getElementById('toggle-all-qa').addEventListener('click', e => {
+      allQaOpen = !allQaOpen;
+      document.querySelectorAll('.qa-det').forEach(d => { d.open = allQaOpen; });
+      e.target.textContent = allQaOpen ? '收合全部' : '展開全部';
+    });
+
+    // ==================== 7. INTERACTIVE PEER VALUATION TABLE ====================
+    function renderPeerTable(basis) {
+      const isAdj = basis === 'adjusted';
+      const rows = [
+        ['參考股價（2026/12 中旬）', '<strong>108.32 美元</strong>', '~422–440', '~250–253', '~263–267', '~40.75', '<strong>119.22 美元</strong>'],
+        ['市值（Market Cap）', isAdj ? '<strong>3,401 億</strong>（12/10 股本）' : '<strong>3,377 億</strong>', '3.14 兆', '2.71 兆', '3.23 兆', '227 億', '2.87 兆'],
+        ['企業價值（EV）', isAdj ? '<strong style="color:var(--error)">~6,247–6,297 億*</strong>' : '<strong>4,756 億</strong>', '3.21 兆', '2.90 兆', '3.11 兆', '847 億', '2.83 兆'],
+        ['Forward P/E（NTM）', '<strong style="color:var(--success)">12.02x</strong>（~10.1x FY28E）', '20.33x', '25.34x', '19.09x', 'N/A', '8.27x'],
+        ['PEG Ratio', '<strong style="color:var(--success)">0.42</strong>', '1.24', '1.04', '1.09', 'N/A', '0.19'],
+        ['EV / EBITDA（TTM）', isAdj ? '<strong style="color:var(--error)">~15.5x – 15.9x*</strong>' : '<strong>12.10x</strong>', '15.58x', '15.80x', '16.78x', '16.27x', '11.78x'],
+        ['TTM 自由現金流 / Yield', '<span style="color:var(--error)"><strong>-432 億 / -12.78%</strong></span>', '+600 億 / +1.91%', '-469 億 / -1.73%', '+198 億 / +0.61%', '-204 億 / -90.1%', '+1,487 億 / +5.12%'],
+        ['總債務（表內／調整）', isAdj ? '<strong style="color:var(--error)">3,193.5 億*</strong>（含半數表外）' : '<strong>1,727 億</strong>（10-Q 全租賃 1,878.5 億）', '1,339 億', '3,048 億', '1,503 億', '662 億', '387 億'],
+        ['Debt / EBITDA', isAdj ? '<strong style="color:var(--error)">~6.5x – 8.1x*</strong>' : '<strong>4.01x</strong>（Slide 19 淨債 3.10x）', '0.63x', '1.50x', '0.79x', '8.67x', '0.16x'],
+        ['利息保障倍數（EBIT/Int）', '<span style="color:var(--warning)"><strong>4.91x</strong></span>', '50.21x', '23.28x', '51.03x', '-0.02x', '298.49x'],
+        ['股息殖利率', '<strong>1.85%</strong>（2.00 美元/股）', '0.93%', '0.00%', '0.34%', '0.00%', '0.84%'],
+        ['華爾街共識目標價（空間）', '<strong>208.33（+92.3%）</strong>', '634.70（+50%）', '327.20（+30%）', '392.34（+49%）', '108.10（+165%）', '232.07（+95%）']
+      ];
+      document.getElementById('peer-tbody').innerHTML = rows.map(r => `
+        <tr>
+          <td class="font-medium">${r[0]}</td>
+          <td class="text-right bg-[var(--content)]">${r[1]}</td>
+          <td class="text-right">${r[2]}</td>
+          <td class="text-right">${r[3]}</td>
+          <td class="text-right">${r[4]}</td>
+          <td class="text-right">${r[5]}</td>
+          <td class="text-right">${r[6]}</td>
+        </tr>`).join('');
+
+      document.getElementById('peer-footnote').innerHTML = isAdj
+        ? '<strong>*半數表外租約資本化口徑：</strong>以 Q2 10-Q 全表內債務（1,878.5 億）加計 2,630 億表外未啟用租約之半數折現值（約 1,315 億）＝ 3,193.5 億；對應全口徑調整 EV 約 6,247 億（含 50 億 Series D 特別股約 6,297 億）。採 StockAnalysis 標準化 TTM EBITDA 分母（約 393 億）計算，EV/EBITDA 即由 12.10x 跳升至 <strong>約 15.5x（標準 EV+1,315 億）至 15.9x（10-Q 全租賃 EV+1,315 億）</strong>，對比微軟 15.58x、亞馬遜 15.80x 折價優勢瞬間消弭。'
+        : '<strong>標準表內口徑（StockAnalysis / S&amp;P Global Market Intelligence）：</strong>ORCL 總債務 1,727 億係表內有息債（1,348.5 億）加計非流動營業租賃（378.0 億）；若嚴格採 Q2 Form 10-Q 全租賃口徑（含流動營業租賃 46.9 億與融資租賃 105.2 億），表內總債務為 <strong>1,878.5 億美元</strong>、Slide 19 淨債務為 1,531.2 億（3.10x TTM Adj. EBITDA 493.6 億）。';
+    }
+
+    document.querySelectorAll('[data-peer-basis]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-peer-basis]').forEach(b => {
+          b.classList.remove('active');
+          b.classList.add('text-[var(--muted-foreground)]');
+        });
+        btn.classList.add('active');
+        btn.classList.remove('text-[var(--muted-foreground)]');
+        renderPeerTable(btn.dataset.peerBasis);
+      });
+    });
+
+    // ==================== 8. INTERACTIVE SCENARIO MODELER ====================
+    const wBull = document.getElementById('w-bull');
+    const wBase = document.getElementById('w-base');
+    const wBear = document.getElementById('w-bear');
+
+    function updateScenario() {
+      const rb = Number(wBull.value), rm = Number(wBase.value), rk = Number(wBear.value);
+      const sum = rb + rm + rk || 1;
+      const pb = rb / sum, pm = rm / sum, pk = rk / sum;
+      document.getElementById('w-bull-val').textContent = Math.round(pb * 100) + '%';
+      document.getElementById('w-base-val').textContent = Math.round(pm * 100) + '%';
+      document.getElementById('w-bear-val').textContent = Math.round(pk * 100) + '%';
+
+      const fv = pb * 197.5 + pm * 125.0 + pk * 75.0;
+      const ret = ((fv - 108.32) / 108.32) * 100;
+      document.getElementById('fair-value').textContent = fv.toFixed(1) + ' 美元';
+      const retEl = document.getElementById('implied-return');
+      retEl.textContent = (ret >= 0 ? '+' : '') + ret.toFixed(1) + '%（vs. 108.32）';
+      retEl.style.color = ret >= 10 ? 'var(--success)' : ret >= 0 ? 'var(--warning)' : 'var(--error)';
+
+      const pos = Math.min(97, Math.max(3, ((fv - 50) / 180) * 100));
+      document.getElementById('fv-marker').style.left = pos + '%';
+    }
+
+    [wBull, wBase, wBear].forEach(el => el.addEventListener('input', updateScenario));
+    document.getElementById('reset-weights').addEventListener('click', () => {
+      wBull.value = 25; wBase.value = 50; wBear.value = 25;
+      updateScenario();
+    });
+
+    // ==================== 9. STANDALONE LIGHT/DARK TOGGLE ====================
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const themeLabel = document.getElementById('theme-label');
+    function syncThemeLabel() {
+      const isDark = document.documentElement.classList.contains('dark');
+      themeLabel.textContent = isDark ? '淺色' : '深色';
+    }
+    syncThemeLabel();
+    themeToggleBtn.addEventListener('click', () => {
+      const isDark = document.documentElement.classList.toggle('dark');
+      try { localStorage.setItem('orcl-report-theme', isDark ? 'dark' : 'light'); } catch (e) {}
+      syncThemeLabel();
+      window.dispatchEvent(new Event('themechange'));
+    });
+
+    // ==================== INIT & THEME SYNC ====================
+    function initAll() {
+      renderChart1(currentChart1Mode);
+      renderRpoChart();
+      selectNode('need');
+      renderForensicTab('refund');
+      renderCallView('audit');
+      renderPeerTable('standard');
+      updateScenario();
+    }
+    initAll();
+    window.addEventListener('themechange', () => {
+      renderChart1(currentChart1Mode);
+      renderRpoChart();
+    });
+  </script>
+</body>
+</html>
